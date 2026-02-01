@@ -1,0 +1,4307 @@
+[
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "私の調べたかぎりでは、何人と _______ その男を害することを欲するような理由が、どこにもまったく見あたらないんですよ。",
+    "options": [
+      "1) いえども",
+      "2) いったらば",
+      "3) いえばこそ",
+      "4) いったからには"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "いえども"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "さすがに一流の歌手　_______ 違う。１回の出演料が数百万円だという。",
+    "options": [
+      "1) ともすると",
+      "2) ともなると",
+      "3) のはいえ",
+      "4) といっても"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "ともなると"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "車が角を曲がると、橋本は身を起こし、わたしの血　_______ の腕を握った。",
+    "options": [
+      "1) ずくめ",
+      "2) まみれ",
+      "3) ばはり",
+      "4) みずく"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "まみれ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "人前で演技をするのは初めての経験　_______ 、彼はひどく緊張していた。",
+    "options": [
+      "1) とあって",
+      "2) にあって",
+      "3) として",
+      "4) にして"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "とあって"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "コンピュータがデジタルハブになると最初に見 _______ のはわが社だ。",
+    "options": [
+      "1) ぬいて",
+      "2) ぬく",
+      "3) ぬいた",
+      "4) ぬき"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "ぬいた"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "もう少し早く病院に行けば助かった　_______ 、放っておいたので、手遅れになってしまった。",
+    "options": [
+      "1) もので",
+      "2) ものか",
+      "3) ものを",
+      "4) ものに"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "ものを"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "中村は三杯目のウォッカを飲みほし、キッチンの窓から外を見る　_______ 見た。",
+    "options": [
+      "1) ばかりか",
+      "2) のみならず",
+      "3) ともなしに",
+      "4) どころではなく"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "ともなしに"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼は自分の息子がどうなっているかを、一度　_______ 調べようとはしない。",
+    "options": [
+      "1) よりも",
+      "2) だけは",
+      "3) たりとも",
+      "4) ばかりか"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "たりとも"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "子どものころ、死については　_______ だに恐ろしかった。",
+    "options": [
+      "1) 考え",
+      "2) 考えた",
+      "3) 考えて",
+      "4) 考える"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "考える"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "僕が席に着く　_______ 、彼女が待ってましたとばかりにやって来た。",
+    "options": [
+      "1) 次第で",
+      "2) や否や",
+      "3) が最後",
+      "4) 末に"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "や否や"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼は思わせ _______ な笑みを浮かべてわたしを見た。",
+    "options": [
+      "1) びる",
+      "2) だの",
+      "3) すら",
+      "4) ぶり"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "ぶり"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "苦難に満ちたあの人の人生は、涙なくしては _______ 。",
+    "options": [
+      "1) 語る",
+      "2) 語らない",
+      "3) 語れる",
+      "4) 語れない"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "語れない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "他人を犠牲にする _______ なしに、個人の望みを達成することは困難だと考えている人も います。",
+    "options": [
+      "1) の",
+      "2) こと",
+      "3) もの",
+      "4) ところ"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "こと"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "そこは小さなアパートメントで、においについて言えば、バニラの香りのキャンドルと古いカーペットが負けじと張り合っているらしかった。家具や装飾品は貧相としか　_______ 。",
+    "options": [
+      "1) 言いそうもない",
+      "2) 言うそうもない",
+      "3) 言うようがない",
+      "4) 言いようがない"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "言いようがない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "わかりました。貸金庫に何がはいっているの　_______ 、それを三浦さんに届けましょう。",
+    "options": [
+      "1) であれ",
+      "2) ごとき",
+      "3) まじき",
+      "4) にして"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "であれ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "あいつはどこへ逃げたかは　_______ 、どこから来たかだけはわかりそうです。",
+    "options": [
+      "1) わからるほどで",
+      "2) わからるまでも",
+      "3) わからないほどで",
+      "4) わからないまでも"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "わからないまでも"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "映画を見終わって、主人公の生き方に　_______ 、自分の生き方がいかにいいかげんだったか、強く反省した。",
+    "options": [
+      "1) かけて",
+      "2) よって",
+      "3) あって",
+      "4) ひきかえ"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "ひきかえ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "髪　_______ 、夕べはふさふさと豊かだったのに、けさはまだシャワーを浴びていないのか、べっとりと湿っている。",
+    "options": [
+      "1) とみると",
+      "2) ときている",
+      "3) ときたら",
+      "4) といわず"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "ときたら"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "チンパンジーは人間の模倣を　_______ のみならず、互いに協力して共同作業をしているらしいという報告もある。",
+    "options": [
+      "1) して",
+      "2) する",
+      "3) せず",
+      "4) しまい"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "する"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "びっくりした。ただただ、ぼうぜん。あの瞬間のことは、　_______ 忘れることができない。",
+    "options": [
+      "1) 忘れようにも",
+      "2) 忘れても",
+      "3) 忘れようとしても",
+      "4) 忘れようとも"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "忘れようにも"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "たった三十分のあいだに、高木の変わり様 _______ 。",
+    "options": [
+      "1) といえなかった",
+      "2) といおうもなかった",
+      "3) といってもなかった",
+      "4) といったらなかった"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "といったらなかった"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "強風で、家から　_______ 出られなかった。",
+    "options": [
+      "1) 出ようにも",
+      "2) 出ようが",
+      "3) 出たなら",
+      "4) 出れば"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "出ようにも"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "急に大学を退学したのはなぜか、わたし　_______ 思う理由があります。",
+    "options": [
+      "1) だに",
+      "2) なりに",
+      "3) ままに",
+      "4) なしに"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "なりに"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "損失を最小限度に　_______ ことには気持ちがやすまらない。",
+    "options": [
+      "1) くいとめた",
+      "2) くいとめる",
+      "3) くいとめない",
+      "4) くいとめなかった"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "くいとめない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "脱ぎ捨てられたドレスたちが床　_______ 、ベッド　_______ 、椅子　_______ 広げられ、鮮やかな色があれこれと重なり、そこにはぐれたリボンがごっちゃになっている。",
+    "options": [
+      "1) としたって/としたって/としたって",
+      "2) とあれば/とあれば/とあれば",
+      "3) ともなく/ともなく/ともなく",
+      "4) といわず/といわず/といわず"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "といわず/といわず/といわず"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "わたしたちは小道に入るころには、細かい雨さえ降りだしてきた。だが千葉くんは　_______ 、もどかしげに路をいそぐし、わたしたちもあとに続いた。",
+    "options": [
+      "1) ものともせず",
+      "2) ものとして",
+      "3) ものならず",
+      "4) ものながら"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "ものともせず"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "白鳥がそばを離れてからはまた独りでおり、議論が白熱していくの　_______ 、一言も発さずにいた。",
+    "options": [
+      "1) をもとに",
+      "2) をよそに",
+      "3) をもって",
+      "4) をこめて"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "をよそに"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "できるかぎり早く新しいウェディングドレスを作ると約束しないかぎり結婚式はおこなわない」と彼女が涙　_______ 訴えた。",
+    "options": [
+      "1) ながら",
+      "2) ながらに",
+      "3) ながらも",
+      "4) ながらで"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "ながらに"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "申請書の提出締め切りは明日の午後４時だが、早めに出せればそれに　_______ 。",
+    "options": [
+      "1) こしたことはない",
+      "2) こすことはない",
+      "3) こしたことではない",
+      "4) こすことではない"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "こしたことはない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼はテレビゲームが大好きでゲーム機の前に　_______　最後、何時間でもやり続ける。",
+    "options": [
+      "1) すわったが",
+      "2) すわったの",
+      "3) すわるの",
+      "4) すわったから"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "すわったが"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "まだ十五の小娘 _______ 、彼女にはプランテーションの女主人として責任を引き受ける心構えが充分にできている。",
+    "options": [
+      "1) といえば",
+      "2) とばかりに",
+      "3) とはいえ",
+      "4) ともなく"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "とはいえ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "身長２メートル _______ 大男が、突然、目の前に現れた。",
+    "options": [
+      "1) だけある",
+      "2) からする",
+      "3) だけする",
+      "4) からある"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "からある"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "今日び、鉄製のレールの交換 _______ 、あらゆる鉄製品は補充がきわめて困難な状況にある。",
+    "options": [
+      "1) はおかず",
+      "2) はさておき",
+      "3) はおろか",
+      "4) はそっちのけで"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "はおろか"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "話をおもしろくするためだろうか、あの人はものごとを大げさに言う _______ 。",
+    "options": [
+      "1) きらいがある",
+      "2) きらいではない",
+      "3) きらいらしい",
+      "4) きらいがない"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "きらいがある"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "その頃すでに、いたずらではすまされぬことをしでかして、私が裁判所から注意を受ける _______ 。",
+    "options": [
+      "1) しまつだ",
+      "2) しまいだ",
+      "3) かぎりだ",
+      "4) おわりだ"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "しまつだ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "大阪でわたしに会って _______ 、あなたの人生はいたってスキャンダラスなものになっているし、その責任の大半はわたしにある。",
+    "options": [
+      "1) というもの",
+      "2) はいうものの",
+      "3) たるもの",
+      "4) からというもの"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "からというもの"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "前線の兵力がますます衰え、ますます後方へと退却を _______ 。",
+    "options": [
+      "1) 余儀なくしている",
+      "2) 余儀なくされている",
+      "3) 余儀なくさせている",
+      "4) 余儀なくしてもらっている"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "余儀なくされている"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "人を殺さ _______ 毒物を三日前に飲まされたのに、あなたがどうしてまだ生きているの？",
+    "options": [
+      "1) ずとも",
+      "2) ずじまい",
+      "3) ずにはおかない",
+      "4) ずにはならない"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "ずにはおかない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "腕のいい熟練工たちであり、彼ら _______ 連合軍はプストル、ライフル、大砲、弾薬などを造るのにもひどく難儀していただろう。",
+    "options": [
+      "1) なければ",
+      "2) なしには",
+      "3) ないので",
+      "4) ないのに"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "なしには"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "あの作家は天才なのだから、わずか三日で傑作を書いたからといって、驚く _______ 。",
+    "options": [
+      "1) にはあたらない",
+      "2) べきことだ",
+      "3) にきまっている",
+      "4) にちがいない"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "にはあたらない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "子供じゃ _______ まいし、わたしだって目はついているんだよ。あなたが妊娠していることぐり分かる。",
+    "options": [
+      "1) いる",
+      "2) ある",
+      "3) である",
+      "4) いっている"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "ある"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "君自身の問題だから、「やめてしまえ」 _______ 、いまいちど考え直してみたらどうだろうか。",
+    "options": [
+      "1) とまでは言わなくて",
+      "2) とも言うまいし",
+      "3) とまでは言わないが",
+      "4) とも言わねばならず"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "とまでは言わないが"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "亜美はうんざりして耐えられないと _______ ばかりに口をゆがめた。",
+    "options": [
+      "1) 言った",
+      "2) 言わん",
+      "3) 言おう",
+      "4) 言わない"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "言わん"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "経済問題の解決には、政府や企業の対応もさること _______ 、消費者の態度も重要な要素となる。",
+    "options": [
+      "1) ながら",
+      "2) であり",
+      "3) でなく",
+      "4) とともに"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "ながら"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "必ずしも二人きりにならなくてもいいですよ。先輩がわたしたちの話に同席しても _______ のです。",
+    "options": [
+      "1) むりである",
+      "2) むりもない",
+      "3) さしつかえる",
+      "4) さしつかえない"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "さしつかえない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "橋本さんは親切で _______ 五十万円くれました。",
+    "options": [
+      "1) ありえず",
+      "2) あるがまま",
+      "3) あればこそ",
+      "4) あってさえ"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "あればこそ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "ブラウン家の娘のなかでも一番きれいな子が、なんでまた、あんなどら声で赤ら顔で自分の耳のあたりまでしか背丈がない小男と結婚することになったのか、その理由は _______ だった。",
+    "options": [
+      "1) 分からずすまない",
+      "2) 分からずにはおかない",
+      "3) 分からずにはすまない",
+      "4) 分からずじまい"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "分からずじまい"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "町　_______　のゴミを少なく運動が効を奏して、一年でゴミの量が半滅した。",
+    "options": [
+      "1) さかり",
+      "2) ぐるみ",
+      "3) みどろ",
+      "4) まみれ"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "ぐるみ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "アメリカがこの連合国の勝利に力をかす _______ 乗り込んでくるはずだ。",
+    "options": [
+      "1) べく",
+      "2) びる",
+      "3) かれ",
+      "4) なみ"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "べく"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "実際には、彼があなたをねたんでいたと信ずる _______ 理由はないよ。",
+    "options": [
+      "1) にたえる",
+      "2) にたる",
+      "3) にたりない",
+      "4) にたりていない"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "にたる"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "食事がすんだところへ、川島さんの来訪が告げられた。 _______ _______ …★… _______ 、わたしたちは川島さんの姿を見ていなかった。",
+    "options": [
+      "1) もの",
+      "2) という",
+      "3) 三日",
+      "4) この"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "という"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "わたしは _______ _______ …★… _______ だろうが、あの人には死んでもしたくないことがたくさんあるはず。",
+    "options": [
+      "1) なんだって",
+      "2) する",
+      "3) とあれば",
+      "4) 必要"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "なんだって"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼は馬車を馬車預かり所に預けてしまい、自分以外 _______ _______ …★… _______ 厳命まで出していた。",
+    "options": [
+      "1) 使わせる",
+      "2) という",
+      "3) べからず",
+      "4) には"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "べからず"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "_______ _______ …★… _______ 、喜んでお金をお返しします。新しいスマートフォンを買うというなら、お断りせざるをえません。",
+    "options": [
+      "1) を買う",
+      "2) ので",
+      "3) あれば",
+      "4) 食べ物だの需品だの"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "ので"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "勉強よりまず健康のことを考えるべきだ。試験に合格しても、 _______ _______ …★… _______ 。",
+    "options": [
+      "1) しまったら",
+      "2) 病気に",
+      "3) なって",
+      "4) それまでだ"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "しまったら"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "ベストを尽くしてやれば、成功しようと _______ _______ …★… _______ のではないか。",
+    "options": [
+      "1) 関係",
+      "2) しまい",
+      "3) と",
+      "4) ない"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "関係"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "服装はいつもとだいぶ違うが、やっぱりあれは _______ _______ …★… _______ 。",
+    "options": [
+      "1) に",
+      "2) 相違",
+      "3) 田中さん",
+      "4) ない"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "相違"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "どこに行き着きたかったかですって？ _______ _______ …★… _______ わ。お金のある安定した生活に決まっているじゃないの。",
+    "options": [
+      "1) まで",
+      "2) ない",
+      "3) 聞く",
+      "4) も"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "も"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼女は _______ _______ …★… _______ を駆け上がった。",
+    "options": [
+      "1) ごとく",
+      "2) 階段",
+      "3) 猫",
+      "4) の"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "ごとく"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "あなたは自分の命を救ってくれた男性に感謝の念を持たないのですか？あの人は _______ _______ …★… _______ あなたを助けにいったんですよ。",
+    "options": [
+      "1) まで",
+      "2) さらして",
+      "3) 自分を",
+      "4) 危険に"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "さらして"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "山本は、歴史的な事実 _______ 、あるアイデアを会議で提案したのが誰かという記憶の話 _______ 、なにが真実なのかを考えることなく断言してしまう。",
+    "options": [
+      "1) であれ/であれ",
+      "2) ですら/ですら",
+      "3) なり/なり",
+      "4) やら/やら"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "であれ/であれ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼は良い意味でも悪い意味でも本能のおもむく _______ 行動した。",
+    "options": [
+      "1) おりに",
+      "2) なりに",
+      "3) ままに",
+      "4) よそに"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "ままに"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼の今朝の行動は、なにもの _______ もまして、英雄的な行動でした。",
+    "options": [
+      "1) まで",
+      "2) から",
+      "3) で",
+      "4) に"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "に"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼女がつねに威厳と尊崇の念　_______ 語る。",
+    "options": [
+      "1) をへて",
+      "2) をかねて",
+      "3) をもって",
+      "4) をおいて"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "をもって"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "ある時、米国の安全保障にとって重要で、大統領が定めた基準を満たしたと確信したが _ 、私は特定の攻撃を支持した。",
+    "options": [
+      "1) ゆえに",
+      "2) くせに",
+      "3) だけに",
+      "4) のみに"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "ゆえに"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "あそこの家の父親は、毎日朝から酒を飲んで暴れている。息子は、仕事もせず賭けごとに夢中になっている。まったく、父も父　_______ 子も子だ。",
+    "options": [
+      "1) と",
+      "2) では",
+      "3) なら",
+      "4) にして"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "なら"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "部下からそんなことを言われる　_______ 、さぞ不愉快だっただろう。",
+    "options": [
+      "1) では",
+      "2) には",
+      "3) とは",
+      "4) かは"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "とは"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "大半の見学者たちは、このデスマスクをひと目　_______ なり身を硬くして、嫌悪を覚える。",
+    "options": [
+      "1) 見る",
+      "2) 見た",
+      "3) 見ている",
+      "4) 見られる"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "見る"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "ブランドバックの買い取り額は数十万円　_______ でしょう。",
+    "options": [
+      "1) というもの",
+      "2) というところ",
+      "3) ときている",
+      "4) といえなくもない"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "というところ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "おかしな製品を作る　_______ 、遅れたほうがましだ。",
+    "options": [
+      "1) ものなら",
+      "2) くらいなら",
+      "3) それなら",
+      "4) ことなら"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "くらいなら"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "わたしは　_______ 彼の勘違いを指摘するようなことはもちろんしなかった。",
+    "options": [
+      "1) あえて",
+      "2) でもって",
+      "3) がてら",
+      "4) てっきり"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "あえて"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「どう？」鈴木は、理解する　_______ 不安の色を浮かべながら訊ねた。",
+    "options": [
+      "1) に欠かせない",
+      "2) に如くはない",
+      "3) にかたくない",
+      "4) に忍びない"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "にかたくない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "わたしがあなたを恐れないと同じように、あなたももうわたしを恐れるには　_______ 。",
+    "options": [
+      "1) およばない",
+      "2) べくもない",
+      "3) までもない",
+      "4) あたらない"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "およばない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "あそこでは一流ホテル　_______ 豪華な雰囲気が味わえる。",
+    "options": [
+      "1) がてらの",
+      "2) ならではの",
+      "3) かぎりの",
+      "4) ごときの"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "ならではの"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "口には　_______ 、宣言などしなくても、誓いなど立てなくても、僕は自分の生命を君に賭けていた。",
+    "options": [
+      "1) 出さずに",
+      "2) 出さずにすんでも",
+      "3) 出さずとも",
+      "4) 出さずには"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "出さずとも"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "患者のプライバシーをほかの人に漏らすなんて、医者としてある　_______ ことだ。",
+    "options": [
+      "1) べからず",
+      "2) はずの",
+      "3) かぎりの",
+      "4) まじき"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "まじき"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "あなた、アキラとエミの結婚を本気で許すつもり？アキラでは物足りない　_______ けど、彼は貧乏人なんだし、それに…",
+    "options": [
+      "1) ということじゃない",
+      "2) というわけじゃない",
+      "3) というところじゃない",
+      "4) というものでもない"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "というわけじゃない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "では一両日のうち、調査の結果をお知らせ　_______ 、わたしのほうからお訪ねいたします。",
+    "options": [
+      "1) ごとき",
+      "2) ずくめ",
+      "3) かたわら",
+      "4) かたがた"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "かたがた"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "この問題のいかん　_______ 、僕はこの会社で仕事を継続すべきか、それとも店の管理と経営へ焦点を転向させるべきかが決するのだ。",
+    "options": [
+      "1) にいたって",
+      "2) にかかって",
+      "3) によって",
+      "4) にかぎって"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "によって"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼女は彼の恐ろしい顔を　_______ たえなかった。息がつまるような気がした。",
+    "options": [
+      "1) 見るに",
+      "2) 見ても",
+      "3) 見ずに",
+      "4) まででは"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "見るに"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼が作る製品は、いずれも、すばらしいデザインや外見、フィーリング、エレガンス、人間らしさ、 _______ ロマンスとテクノロジーが一体となっている。",
+    "options": [
+      "1) 場合になると",
+      "2) 場合によると",
+      "3) 場合によっては",
+      "4) 場合にすれば"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "場合によっては"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "人生はなにが幸いするかわからない _______ 、たぶん、あれはあれでよかったんじゃないかと思う。",
+    "options": [
+      "1) ものを",
+      "2) もので",
+      "3) ものの",
+      "4) ものは"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "もので"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "おまえなんぞにおれの気持ちが _______ か。おれのような立場に立つ気持ちが _______ か。",
+    "options": [
+      "1) わかってしかる/わかってしかる",
+      "2) わかってかねる/わかってかねる",
+      "3) わかってたまる/わかってたまる",
+      "4) わかってたる/わかってたる"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "わかってたまる/わかってたまる"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "この窓は、陽の光がここまで来るには、次第に細くなって、子供 _______ 入ることができないぐらいの窓だ。",
+    "options": [
+      "1) であれ",
+      "2) であって",
+      "3) でもって",
+      "4) ですら"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "ですら"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "たかし氏は不動産業を営む　_______ 、暇を見つけては作家活動をしている。",
+    "options": [
+      "1) かたわら",
+      "2) そばから",
+      "3) ながら",
+      "4) がてら"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "かたわら"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "患者は、昨夜水差しからじかに水を飲もうとして、手がすべり、水差しを落して割ってしまったのだと言った。看護婦はぶつぶつ言いながら、前の破片を片づけ　_______ 、新しい水差しをとりに行った。",
+    "options": [
+      "1) もせずに",
+      "2) もしなくて",
+      "3) はしないで",
+      "4) もしないで"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "もしないで"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "わからない単語があったら、辞書を引く　_______ だれかに聞く　_______ して調べておきなさい。",
+    "options": [
+      "1) なり/なり",
+      "2) こと/こと",
+      "3) と/と",
+      "4) し/し"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "なり/なり"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "わが社は原理原則　_______ 行動する会社だ。それがわからないならわからない人間が悪いのであって、わが社が謙虚になる必要はない。",
+    "options": [
+      "1) にかまけて",
+      "2) にのっとって",
+      "3) にかかわって",
+      "4) に先駆けて"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "にのっとって"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "採否　_______ 、結果は郵便でお知らせします。電話でのお問い合わせには応じられません。",
+    "options": [
+      "1) にあらず",
+      "2) をものともせず",
+      "3) にほかならず",
+      "4) のいかんにかかわらず"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "のいかんにかかわらず"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "優れた会社は「印象」を大事にしなければならない。パッケージからマーケティング　_______ まで、すべての面で会社の価値と重要性を伝えなければならない。",
+    "options": [
+      "1) にいたって",
+      "2) にいたっては",
+      "3) にいたる",
+      "4) にいたっても"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "にいたる"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "去っていく人を _______ _______　…★… _______ 始まらない。",
+    "options": [
+      "1) も",
+      "2) ばかり",
+      "3) いて",
+      "4) 惜しんで"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "いて"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "大人でも充分に _______ _______　…★… _______ です。",
+    "options": [
+      "1) たえる",
+      "2) 作品",
+      "3) に",
+      "4) 鑑賞"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "たえる"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "すべて機械が行い、 _______ _______　…★… _______ 加えられない。",
+    "options": [
+      "1) 人間",
+      "2) いっさい",
+      "3) は",
+      "4) の手作業"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "は"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "アメリカの _______ _______　…★… _______ 、さまざまな要因に影響される。",
+    "options": [
+      "1) 複雑で",
+      "2) 例の",
+      "3) 政策は",
+      "4) ごとく"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "ごとく"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "そんな彼らにしてみれば、_______ _______　…★… _______ 自らつくるもの。",
+    "options": [
+      "1) は",
+      "2) 守る",
+      "3) ルール",
+      "4) ものではなく"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "守る"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "税金は国民の義務とはいえ、_______ _______　…★… _______ 節税したいのは、誰しもが思うところだ。",
+    "options": [
+      "1) 済む",
+      "2) 少しでも",
+      "3) ものなら",
+      "4) 払わずに"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "ものなら"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "ミサイルを多数配置している _______ _______　…★… _______ どうしたらよいですか？",
+    "options": [
+      "1) 日本を",
+      "2) 防衛する",
+      "3) 国から",
+      "4) には"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "防衛する"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "オーストラリアの店先にはトイレットペーパーを求める人々が殺到している。過去48時間で状況はますます悪化し、_______ _______　…★… _______ という話もある。",
+    "options": [
+      "1) が盗まれる",
+      "2) トイレットペーパー",
+      "3) 始末だ",
+      "4) 公衆トイレの"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "が盗まれる"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "叔母は、昔、幼稚園 _______ _______　…★… _______ 、童話をたくさん知っている。",
+    "options": [
+      "1) だけあって",
+      "2) の",
+      "3) 先生",
+      "4) をしていた"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "をしていた"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼は、政治的影響に対ししなやかな感性をみせ、 _______ _______　…★… _______ 、一般庶民の困窮に同情心をよせた。",
+    "options": [
+      "1) 巧みさ",
+      "2) 天性の",
+      "3) これを理解し",
+      "4) をもって"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "をもって"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "新人が仕事中に居眠りしているのを発見。上司としては、見なかった ______ ______ …★… ______ 注意することにした。",
+    "options": [
+      "1) 起こして",
+      "2) ほうっておく",
+      "3) ことにして",
+      "4) わけにもいかず"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "わけにもいかず"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "自分の人生に関わる選択は自分でしたい。たとえその結果失敗したとしても、自分が _______ ______ …★… _______ 経験として受け入れられると思う。",
+    "options": [
+      "1) ひとつの",
+      "2) 決めたことなら",
+      "3) それで",
+      "4) それは"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "それで"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "世界のほとんど　_______　_______　…★… _______　治療を受けられた。",
+    "options": [
+      "1) 望む",
+      "2) 誰もが",
+      "3) ような",
+      "4) べくもない"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "べくもない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "我々は、　_______　_______　…★… _______　ことを誓います。",
+    "options": [
+      "1) 正々堂々と",
+      "2) にのっとり",
+      "3) 戦う",
+      "4) スポーツマン精神"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "正々堂々と"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "もうこんな時間に　_______　_______　…★… _______　間に合いそうもない。",
+    "options": [
+      "1) 急に",
+      "2) 慌てた",
+      "3) ところで",
+      "4) なって"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "慌てた"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…１…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) 子供から感じられた",
+      "2) 子供のことで感じていた",
+      "3) 子供ながらに感じた",
+      "4) 子供だったら感じただろう"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "子供ながらに感じた"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…２…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) ないのかもしれない",
+      "2) ないからだという",
+      "3) ないと思わせたい",
+      "4) ないとしなかったか"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "ないのかもしれない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…３…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) 一度",
+      "2) そこで",
+      "3) さっき",
+      "4) 必ず"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "そこで"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…４…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) 助かってきた",
+      "2) 助かっていったわけだ",
+      "3) 助かっていたかなんだ",
+      "4) 助かった"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "助かった"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…５…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) も",
+      "2) に",
+      "3) より",
+      "4) ぐらい"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "も"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "採用の条件には合わないが、だめ　_______　から、この会社に履歴書を出してみよう。",
+    "options": [
+      "1) でもともとだ",
+      "2) と言うことだ",
+      "3) ならば",
+      "4) にしたら"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "でもともとだ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "年老いた人をだますなんて、人にある　_______　行為だ。",
+    "options": [
+      "1) まいし",
+      "2) ものを",
+      "3) まじき",
+      "4) だろう"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "まじき"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "名誉にかかわることだから、いざとなれば莫大なお金を　_______　、裁判で争うつもりだ。",
+    "options": [
+      "1) 使ってさえ",
+      "2) 使ってこそ",
+      "3) 使ってでも",
+      "4) 使ってまで"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "使ってでも"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "いくら忙しいからって、健康を　_______　して不規則な生活をしていると、そのうち入院するはめになるぞ。",
+    "options": [
+      "1) かまわず",
+      "2) なおざりに",
+      "3) ものともせず",
+      "4) ひかえず"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "なおざりに"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "バスの窓から大きな虹が見えたので写真を撮った。山道を走るバスに　_______　けっこう良く撮れていた。",
+    "options": [
+      "1) 揺られながらにしては",
+      "2) 揺られながらとなれば",
+      "3) 揺られっぱなしなのか",
+      "4) 揺られっぱなしだとは"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "揺られながらにしては"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "週末で道が込んでいるそうだが、それ　_______　２時間遅れはひどい。",
+    "options": [
+      "1) にしては",
+      "2) にひきかえ",
+      "3) にもまして",
+      "4) にしても"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "にしても"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "花見の季節　_______　、上野公園は大勢の見物客で大変にぎやかだ。",
+    "options": [
+      "1) ならでは",
+      "2) ともなると",
+      "3) とともに",
+      "4) なればこそ"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "ともなると"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "東京公演を　_______　、そのグループは全国各地でコンサートを開くらしい。",
+    "options": [
+      "1) かわきりに",
+      "2) かえりみず",
+      "3) 前にして",
+      "4) 禁じえず"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "かわきりに"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼女はケーキ作りがとても上手なのだが、甘いものが好きなの　_______　、そうでもない。",
+    "options": [
+      "1) かいなか",
+      "2) かのように",
+      "3) かというと",
+      "4) かとみれば"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "かというと"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "テニスの木村健一選手は、おととしの全日本大会優勝　_______　、競技から離れていたが、昨日、正式に引退を表明した。",
+    "options": [
+      "1) を最後に",
+      "2) を皮切りに",
+      "3) にあたって",
+      "4) に沿って"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "を最後に"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "田んぼにはどこからともなくカエルがやってきて、うるさいこと　_______　。",
+    "options": [
+      "1) ではあるまいし",
+      "2) といったらありはしない",
+      "3) を余儀なくされた",
+      "4) でもなんでもない"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "といったらありはしない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "今年は、景気の回復傾向　_______　、大企業を中心に給与の支給額が増えると見込まれている。",
+    "options": [
+      "1) に限って",
+      "2) を受けて",
+      "3) にわたって",
+      "4) を含めて"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "を受けて"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼の演奏が終わると、会場からは　_______　拍手がわきあがった。",
+    "options": [
+      "1) 割れんばかりの",
+      "2) 割らんばかりに",
+      "3) 割れんための",
+      "4) 割らんために"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "割れんばかりの"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "課長ときたら、こちらの釈明を聞き　_______　、一方的に怒るんだから困ったもんだ。",
+    "options": [
+      "1) こそすれ",
+      "2) ことなしに",
+      "3) にかまけて",
+      "4) もしないで"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "もしないで"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "最初の計画に　_______　工事を行う予定です。",
+    "options": [
+      "1) ついだ",
+      "2) 至った",
+      "3) 即した",
+      "4) 比した"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "即した"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "社長は、「常に魅力ある新商品を開発し続けることが重要であり、それ　_______　_______　…★… _______　ない」と語った。",
+    "options": [
+      "1) など",
+      "2) 会社の成長",
+      "3) 望みようも",
+      "4) なくして"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "など"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "山で道に迷ってしまったようだ。声　_______　_______　…★… _______　答えなかった。",
+    "options": [
+      "1) 叫んで",
+      "2) 誰も",
+      "3) を限りに",
+      "4) みたが"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "みたが"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "あと　_______　_______　…★… _______　いただきます。",
+    "options": [
+      "1) 特価提供を",
+      "2) ５名様を",
+      "3) もちまして",
+      "4) 締め切らせて"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "特価提供を"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "犯罪心理学者でもある小説家大石竜也が描く巧みな心理描写は、犯罪心理学に精通した ______ ______ …★… _______ ものである。",
+    "options": [
+      "1) 専門家",
+      "2) 初めて",
+      "3) にして",
+      "4) 書ける"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "初めて"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "連休中、　_______　_______　…★… _______　、公園や博物館まで親連れであふれていた。",
+    "options": [
+      "1) に",
+      "2) 海や山は",
+      "3) およばず",
+      "4) 言う"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "に"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "課題の締め切り前になると、もっと時間があればと思うが、　_______　、きっと遊んでしまうのだろうとも思う。",
+    "options": [
+      "1) あるにはあるが",
+      "2) あったらあったで",
+      "3) あるとないとでは",
+      "4) あったりなかったりで"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "あったらあったで"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "若いころに経験したつらいことは　_______　によっては、長い人生においてプラスになることが多いだろう。",
+    "options": [
+      "1) 考えよう",
+      "2) 考えかけ",
+      "3) 考えぬく",
+      "4) 考えること"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "考えよう"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "子供が生まれたの　_______　タバコをやめた。何度も禁煙用の薬を飲んだものの、成功しなかったのに、血は薬よりも強しだ。",
+    "options": [
+      "1) をかわきりに",
+      "2) がために",
+      "3) を機に",
+      "4) がゆえに"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "を機に"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "この島では、春になると、花　_______　花が一斉に咲いて、島全体を埋め付くします。",
+    "options": [
+      "1) だの",
+      "2) との",
+      "3) なり",
+      "4) という"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "という"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "張り紙には「関係者以外、立ち入る　_______　」と書いてある。",
+    "options": [
+      "1) きらいがる",
+      "2) にかたくない",
+      "3) べからず",
+      "4) を禁じ得ない"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "べからず"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…１…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) するように",
+      "2) しないようにする",
+      "3) しようとする",
+      "4) しなくてもいい"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "しないようにする"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…２…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) なりかねる",
+      "2) なりえない",
+      "3) なりうる",
+      "4) なりがち"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "なりうる"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…３…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) わけです",
+      "2) ことです",
+      "3) ものです",
+      "4) はずです"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "わけです"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…４…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) つまり",
+      "2) それでは",
+      "3) もっとも",
+      "4) ところが"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "ところが"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…５…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) でもしか",
+      "2) しか",
+      "3) でも",
+      "4) だけ"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "でも"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…６…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) でも",
+      "2) しか",
+      "3) でもしか",
+      "4) だけ"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "しか"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "人はトップの座につくと、　_______　独断的な判断を下しがちになる。",
+    "options": [
+      "1) ともあろうものが",
+      "2) どうにかして",
+      "3) どちらからともなく",
+      "4) ともすれば"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "ともすれば"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "今回のプロジェクトは絶対とはいえ　_______　、成功する確率はかなり高いと思います。",
+    "options": [
+      "1) ないまでも",
+      "2) ないことには",
+      "3) ないでもない",
+      "4) ないでは"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "ないまでも"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "３割で安くしてあげるとすれば、ただ　_______　の値段になってしまう。",
+    "options": [
+      "1) のみならず",
+      "2) も同然",
+      "3) 同じ",
+      "4) 同時に"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "も同然"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "歯ブラシなどの非常用品はやはり　_______　ものがいい。",
+    "options": [
+      "1) 使いつけた",
+      "2) 使いすてた",
+      "3) 使いはたした",
+      "4) 使いこなした"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "使いつけた"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "冗談にも　_______　がある。言葉に気をつけなさい。",
+    "options": [
+      "1) わけ",
+      "2) きり",
+      "3) むき",
+      "4) ほど"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "ほど"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "今回の最優秀作品に対して、審査員たちは、「こんな瞬間を写真に収めることができたなんて、まさに奇跡　_______　」と絶賛している。",
+    "options": [
+      "1) とでも言えばいい",
+      "2) とすら言おうとしない",
+      "3) としか言いようがない",
+      "4) と言ってもしかたがない"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "としか言いようがない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "土砂崩れで道がふさがれており、それ以上　_______　進めない状態だった。",
+    "options": [
+      "1) 進めるかたわら",
+      "2) 進めつつも",
+      "3) 進めるがはやいか",
+      "4) 進めようにも"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "進めようにも"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "夫　「見て。実家から米が届いたよ。」",
+    "options": [
+      "1) 妻　「わあ、すごい。これだけたくさんあれば、わたしたち、当分お米は　_______　ね。」",
+      "2) 買ってきてはないんだ",
+      "3) 買ったきりになってる",
+      "4) 買わなくて済みそうだ",
+      "5) 買うつもりじゃなかった"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "買ったきりになってる"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "子供サッカー教室に、プロサッカー選手の上田幸太が参加した。上田選手が来ることは参加者には　_______　、突然の登場にみんな驚いていた。",
+    "options": [
+      "1) 知られつつも",
+      "2) 知らされておらず",
+      "3) 知らされていないと",
+      "4) 知られたためか"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "知らされておらず"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "暦の上では春になった　_______　、まだまだ肌寒い日が続いている。",
+    "options": [
+      "1) とはいえ",
+      "2) からといって",
+      "3) 以上",
+      "4) だけあって"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "とはいえ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "来年２月のコンサート　_______　　_______　…★… _______　となるCDを発売した。",
+    "options": [
+      "1) をもって",
+      "2) ６枚目にして最後",
+      "3) が",
+      "4) 解散するバンド"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "が"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "期待は　_______　　_______　…★… _______　を禁じえなかった。",
+    "options": [
+      "1) さすがに",
+      "2) 喜び",
+      "3) 受賞の知らせには",
+      "4) しなかったけど"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "さすがに"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "この仕事をすべて　_______　　_______　…★… _______　無理だ。",
+    "options": [
+      "1) 一人でやる",
+      "2) 新入社員の田中さん",
+      "3) には",
+      "4) のは"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "新入社員の田中さん"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "現代の映画音楽界で、作品の世界観に合わせて _______ _______ …★… _______ だろう。",
+    "options": [
+      "1) 彼女以上に優れている",
+      "2) 才能にかけては",
+      "3) 作曲家はまずいない",
+      "4) 音楽を作る"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "彼女以上に優れている"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "賭け事に一度　_______　　_______　…★… _______　人も多い。",
+    "options": [
+      "1) ずるずると",
+      "2) が最後",
+      "3) 手を出した",
+      "4) 抜けられなくなる"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "ずるずると"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…１…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) その前に",
+      "2) そんな日には",
+      "3) あのあと",
+      "4) あるとき"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "そんな日には"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…２…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) 嬉しくなった",
+      "2) 嬉しそうにこういった",
+      "3) 嬉しくなるものだ",
+      "4) 嬉しそうにこういうものだ"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "嬉しそうにこういった"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…３…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) 決して悪くなかったためだ",
+      "2) 果たしてよかったのだろうか",
+      "3) 全然悪くなかったのだ",
+      "4) まだよかったのではないか"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "全然悪くなかったのだ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…４…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) 彼",
+      "2) 子ども",
+      "3) 大人",
+      "4) 自分"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "彼"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…５…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) 出会いたくてたまらなかった",
+      "2) 出会えたと思った",
+      "3) 出会ってもよかった",
+      "4) 出会えたおかげかもしれなかった"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "出会えたと思った"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "市当局の柔軟な姿勢　_______　、窓口の高圧的な対応は市民の反発を招いている。",
+    "options": [
+      "1) ぬきには",
+      "2) といったら",
+      "3) にひきかえ",
+      "4) はもとより"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "にひきかえ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "せめて１日くれる　_______　、１時間だけとはひどすぎる。",
+    "options": [
+      "1) ならまだしも",
+      "2) ともなると",
+      "3) にあって",
+      "4) ほどでなくても"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "ならまだしも"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "みんなの前でミスを指摘して恥をかかせる　_______　。",
+    "options": [
+      "1) にかぎったことではない",
+      "2) にかかせない",
+      "3) なりなんなりだ",
+      "4) なんてあんまりだ"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "なんてあんまりだ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "普段はLサイズを着ているのに、間違えてMサイズのTシャツを買ってしまった。でも、着てみたら、少しきついが、Mサイズも　_______　。",
+    "options": [
+      "1) 着られなくはなかった",
+      "2) 着られもしなかった",
+      "3) 着られてはならなかった",
+      "4) 着るに着られなかった"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "着られなくはなかった"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "トイレは禁煙です。センサーが感知　_______　警報ベルが鳴りますので、ご注意ください。「火のない所に煙は立たぬ」と言いますからね。",
+    "options": [
+      "1) しないかぎり",
+      "2) するように",
+      "3) すると",
+      "4) しては"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "すると"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "立て礼に雑誌を　_______　と書いてある。",
+    "options": [
+      "1) 立ち読みするべし",
+      "2) 立ち読みするべからず",
+      "3) 立ち読みしかねる",
+      "4) 立ち読みしかねない"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "立ち読みするべからず"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼は眠るが　_______　やすらかに、最期の時を迎えた。",
+    "options": [
+      "1) ごとく",
+      "2) なりに",
+      "3) らしく",
+      "4) じみて"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "ごとく"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "この重要な仕事を任せられるのは彼女　_______　ほかにいるだろうか。",
+    "options": [
+      "1) において",
+      "2) をもって",
+      "3) にかけて",
+      "4) をおいて"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "をおいて"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "日本の経済の一日も早い回復を祈って　_______　。",
+    "options": [
+      "1) かたくない",
+      "2) たえない",
+      "3) やまない",
+      "4) おかない"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "やまない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "苦労する　_______　なしに成功する人もいれば、どんなに苦労しても失敗するもいる。",
+    "options": [
+      "1) の",
+      "2) こと",
+      "3) もの",
+      "4) ところ"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "こと"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼はこの映画で、純粋で不器用な　_______　　_______　…★… _______　までに演じきった。",
+    "options": [
+      "1) その確かな",
+      "2) 主人公を",
+      "3) 見事な",
+      "4) 表現力で"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "表現力で"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "うちの娘は、なぜあんなに買い物に時間がかかるのか。ブラウス　_______　　_______　…★… _______　、全くあきれてしまった。",
+    "options": [
+      "1) 3時間もかかる",
+      "2) だけのことなのに",
+      "3) １枚選ぶ",
+      "4) とは"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "3時間もかかる"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "シーズンともなると、結婚式場では何組ものカップルが挙式するため、前の式が　…★…　_______　_______　 _______　次のカップルが待ち構えている。",
+    "options": [
+      "1) もう",
+      "2) 終わったか",
+      "3) 終わらないか",
+      "4) のうちに"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "終わったか"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼の　_______　　_______　…★… _______　しかたがない。",
+    "options": [
+      "1) 職務怠慢と",
+      "2) 仕事ぶりでは",
+      "3) いわれても",
+      "4) あんな"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "職務怠慢と"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "最近、運動不足だ。何しろ外出　_______　　_______　…★… _______　、あとは朝から晩まで家にいるという生活なのだ。",
+    "options": [
+      "1) もので",
+      "2) 近所のスーパーに行く",
+      "3) 程度の",
+      "4) といったら"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "程度の"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…１…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) に伴う",
+      "2) にたる",
+      "3) にたえる",
+      "4) じみる"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "に伴う"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…２…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) に達する",
+      "2) におよばず",
+      "3) にとどまらず",
+      "4) にとどまる"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "にとどまる"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…３…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) により",
+      "2) にひきかえ",
+      "3) たりとも",
+      "4) のみならず"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "により"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…４…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) きらいがある",
+      "2) といったところだ",
+      "3) とされる",
+      "4) 始末だ"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "とされる"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼女は海外留学のつらい経験を並べあげ、あげくの果てには学業をあきらめて帰国したいと言って泣き出す　_______　。",
+    "options": [
+      "1) いかんだった",
+      "2) しだいだった",
+      "3) しまつだった",
+      "4) かぎりだった"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "しまつだった"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "わたしが小学校に　_______　のころ、父とどこか大きな川へ釣りに行った記憶がある。",
+    "options": [
+      "1) 入ろうが入るまいが",
+      "2) 入るか入らないか",
+      "3) 入っていてもいなくても",
+      "4) 入るにしても入らないにしても"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "入るか入らないか"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "寮はうるさくて勉強できないと思いひとり暮らしを始めたが、勉強する　_______　、さびしくて電話ばかりかけている。",
+    "options": [
+      "1) どころか",
+      "2) からして",
+      "3) ばかりか",
+      "4) ゆえに"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "どころか"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "創業３３年、研究に研究を　_______　、ついに行き着いた味！！自信を持ってお勧めする一品。",
+    "options": [
+      "1) つらね",
+      "2) かさね",
+      "3) つないで",
+      "4) すすいで"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "かさね"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "部下　「課長、W社から納期を一週間早めてほしいという連絡があったんですが。」",
+    "options": [
+      "1) 課長　「え、納期の日程を設定したのはあっちだろう。　_______　、納期まで2週間の今になって、早めろと言うなんて勝手過ぎる。どういうことなんだ。」",
+      "2) 実は",
+      "3) というのは",
+      "4) ただし",
+      "5) それを"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "ただし"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "X交通のバス路線が一部廃止される問題で、会社側から地域住民に対し、路線を廃止する　_______　　_______　…★… _______　について、説明がなされた。",
+    "options": [
+      "1) 及び",
+      "2) に至った",
+      "3) 経緯",
+      "4) 今後の対応"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "及び"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "景気は回復に　_______　　_______　…★… _______　とのことだ。",
+    "options": [
+      "1) ように見えたが",
+      "2) 続く",
+      "3) 厳しい状況が",
+      "4) 向かっている"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "厳しい状況が"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼らは　_______　　_______　…★… _______　前に進んでいる。",
+    "options": [
+      "1) 困難",
+      "2) いかなる",
+      "3) ひたすら",
+      "4) をものともせずに"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "をものともせずに"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "たんぱく質は体の組織を作る重要な成分ですが、多くとった　_______　　_______　…★… _______　ものでもなく、とりすぎは逆に健康に悪影響を及ぼすことがあります。",
+    "options": [
+      "1) より丈夫になる",
+      "2) かというと",
+      "3) からといって",
+      "4) そういう"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "かというと"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "家族みんなが　_______　　_______　…★… _______　幸せだと思う。",
+    "options": [
+      "1) それで",
+      "2) できれば",
+      "3) 一緒に暮らす",
+      "4) ことさえ"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "できれば"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "資金調達がうまくいかず、プロジェクトは中止　_______　。",
+    "options": [
+      "1) を余儀なくさせた",
+      "2) を余儀なくされた",
+      "3) にほかならない",
+      "4) にこしたことはない"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "を余儀なくされた"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "最先端の実験設備を持ったABC研究所の研究施設は、日本一　_______　だろう。",
+    "options": [
+      "1) の疑いがある",
+      "2) を余儀なくさせる",
+      "3) よりほかはない",
+      "4) といっても過言ではない"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "といっても過言ではない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "水泳を　_______　、冬でも風を引かなくなった。",
+    "options": [
+      "1) 習い始めないにしろ",
+      "2) 習い始めてからというもの",
+      "3) 習い始めただけあって",
+      "4) 習い始めてからでなければ"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "習い始めただけあって"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "主演映画のセット　_______　、彼女はコマーシャル、ドラマ、ミュージカルなど様々な分野で活動の場を広げている。",
+    "options": [
+      "1) をかわきりに",
+      "2) をはじめとする",
+      "3) を中心にして",
+      "4) をかぎりに"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "をかわきりに"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…１…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) 受けないんだって",
+      "2) 受けるんだって",
+      "3) 受けないでもないのね",
+      "4) 受けただけましだね"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "受けるんだって"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…２…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) 諦めてたまるものか",
+      "2) 諦めるまでのことだ",
+      "3) 諦めずにはおかない",
+      "4) 諦めようとしない"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "諦めるまでのことだ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…３…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) に決まっている",
+      "2) にかたくない",
+      "3) ことはないよ",
+      "4) のも無理もない"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "ことはないよ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "試合後、木村選手は、「絶対に勝ちたい相手だっただけに、大事な場面でのミスが　_______　」とコメントした。",
+    "options": [
+      "1) 悔やまないようにする",
+      "2) 悔やんでばかりだ",
+      "3) 悔やむべきではない",
+      "4) 悔やまれてならない"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "悔やまれてならない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "浮気は夫または妻としてある　_______　ことだ。",
+    "options": [
+      "1) まじき",
+      "2) はず",
+      "3) わけ",
+      "4) 極める"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "まじき"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "バーゲンセールでただ安いからといってすぐ飛びつくと、　_______　。",
+    "options": [
+      "1) かなり得をするだろう",
+      "2) かならずしも損ではない",
+      "3) 損にも得にもならないものだ",
+      "4) かえって損をすることもある"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "かえって損をすることもある"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "応援してくれる母の気持ちを考えると、やめるとは、　_______　言えない。",
+    "options": [
+      "1) 言おうが",
+      "2) 言うに",
+      "3) 言おうと",
+      "4) 言うや"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "言うに"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "営業部にアシスタント一人を増やす程度のことだから、全員の意見を　_______　と思う。",
+    "options": [
+      "1) 聞きたくてもきけない",
+      "2) 聞かなくてもさしつかえない",
+      "3) 聞かなくてははじまらない",
+      "4) 聞かないわけにはいかない"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "聞かなくてもさしつかえない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "戦争の悲惨な写真を見ると、　_______　。",
+    "options": [
+      "1) 怒らずにはおかない",
+      "2) 怒りでなくてなんだろう",
+      "3) 怒りを禁じえない",
+      "4) 怒るにほかならない"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "怒りを禁じえない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "親の希望もさること　_______　、自分もこの大学に入りたかった。",
+    "options": [
+      "1) であり",
+      "2) でばく",
+      "3) とともに",
+      "4) ながら"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "ながら"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "十年ぶりに復帰した人気歌手のコンサート　_______　、席は早々と埋まっていった。",
+    "options": [
+      "1) とばかりに",
+      "2) ごとく",
+      "3) とあって",
+      "4) とすると"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "とあって"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼は医者　_______　、かつ有名な小説家でもある。",
+    "options": [
+      "1) にして",
+      "2) としても",
+      "3) だれ",
+      "4) からこそ"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "にして"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "新型ゲーム機について、来月あたりに何らかの発表を　_______　　_______　…★… _______　ホームページ上で公表し、話題となっている。",
+    "options": [
+      "1) 見られていた",
+      "2) X社が",
+      "3) 来週にも情報を公開すると",
+      "4) するのではないかと"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "X社が"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "今度こそ　_______　　_______　…★… _______　一日中寝てしまったりする。",
+    "options": [
+      "1) 休みになると",
+      "2) 思っても",
+      "3) いざ",
+      "4) 片付けようと"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "いざ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼はいつも冗談　_______　　_______　 _______　…★…　、本当の気持ちがよく分からない。",
+    "options": [
+      "1) から",
+      "2) ことばかり",
+      "3) めいた",
+      "4) 言っている"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "から"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "デパートのバーゲンで買ったもので、　_______　　_______　…★… _______　よ。",
+    "options": [
+      "1) からといって",
+      "2) ともかぎらない",
+      "3) 品質が悪い",
+      "4) 安い"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "品質が悪い"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "この切手は見た目　_______　　_______　…★… _______　５万円からするらしい。",
+    "options": [
+      "1) 相場では",
+      "2) 大したものでは",
+      "3) からすれば",
+      "4) なさそうだが"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "なさそうだが"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…１…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) 誘いにくくなってしまうだろう",
+      "2) 誘われそうになってしまうだろう",
+      "3) 誘われなくなってしまうだろう",
+      "4) 誘いにくくしてしまうだろう"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "誘われなくなってしまうだろう"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…２…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) 思われかねない",
+      "2) 思われかねる",
+      "3) 思われないですむ",
+      "4) 思われないでいる"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "思われかねない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…３…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) にかぎらず",
+      "2) にかぎって",
+      "3) にかけては",
+      "4) にかまわず"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "にかぎって"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…４…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) したがって",
+      "2) もちろん",
+      "3) ところが",
+      "4) とはいえ"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "もちろん"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "「…５…」に入る最も適当なものはどれか。",
+    "options": [
+      "1) ということにしてもよい",
+      "2) ということにせねばならない",
+      "3) ということにならざるをえない",
+      "4) ということにはならない"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "ということにはならない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "アイスクリーム屋　_______　、夏は暑いに越したことないけど、こう暑くちゃ、人も涼しい所から出たがらない。まあ、痛し痒しだね。",
+    "options": [
+      "1) にしてみれば",
+      "2) としたことが",
+      "3) のわりには",
+      "4) だからとって"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "にしてみれば"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "母　「たかし、宿題は終わったの？」",
+    "options": [
+      "1) たかし「まだ終わってない。今日の宿題、難しくて、全然　_______　。」",
+      "2) わかんないんだもん",
+      "3) わかんないもんか",
+      "4) わかんないんだっけ",
+      "5) わかんないからって"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "たかし「まだ終わってない。今日の宿題、難しくて、全然　_______　。」"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "周囲からどのような批判を　_______　、自らの考えを最後まで貫くべきだ。",
+    "options": [
+      "1) 浴びたといえば",
+      "2) 浴びたにもかかわらず",
+      "3) 浴びようとも",
+      "4) 浴びようにも"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "浴びようとも"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "週末のパーティーに彼女はブラウスもスカートも黒　_______　。",
+    "options": [
+      "1) まみれだ",
+      "2) ずくめだ",
+      "3) めいた",
+      "4) っぽい"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "ずくめだ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "３０歳を過ぎている娘は、　_______　出会いのチャンスを逃し、まだ人生のパートナーにめぐりあっていない。",
+    "options": [
+      "1) 仕事をかえりみず",
+      "2) 仕事もさることながら",
+      "3) 仕事にかまけて",
+      "4) 仕事ならまだしも"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "仕事にかまけて"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "震度６を超える大きな地震だったが、死者が出なかったのが　_______　救いだ。",
+    "options": [
+      "1) せめてもの",
+      "2) ただでさえ",
+      "3) ろくでもない",
+      "4) よほどのこと"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "せめてもの"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "新市長に当選した上田氏は「選挙中に掲げた政策を、市長として私自らが先頭に立って実行して　_______　。」と決意を述べた。",
+    "options": [
+      "1) まいります",
+      "2) 願います",
+      "3) いたします",
+      "4) 頂戴します"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "まいります"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "通訳の試験に合格して、嬉しいの　_______　、果たしてうまくやれるかどうか心配になってきた。",
+    "options": [
+      "1) にからんで",
+      "2) にかかわらず",
+      "3) にのっとって",
+      "4) にもまして"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "にもまして"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "両親を一度に交通事故で亡くした幼い兄妹が引き取り手がないまま、保護施設に入れられるのは見るに　_______　。",
+    "options": [
+      "1) しのびない",
+      "2) ほどがある",
+      "3) も同然だ",
+      "4) そもそもだ"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "しのびない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "この芝居は人間国宝の彼　_______　「難しい」と言わせるほど、演じにくいものである。",
+    "options": [
+      "1) なりに",
+      "2) にして",
+      "3) ゆえの",
+      "4) をおいて"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "にして"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "最近の新入社員と　_______　不満不平ばかり言って少しも働かない。",
+    "options": [
+      "1) あれば",
+      "2) いえども",
+      "3) ばかりに",
+      "4) きたら"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "きたら"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "このページでは、当ホテルにご宿泊いただいたお客様から　_______　ご意見、ご感想を掲載しております。",
+    "options": [
+      "1) なさった",
+      "2) 差し上げた",
+      "3) 頂戴した",
+      "4) おいでくださった"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "頂戴した"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "天ぷらを揚げている　_______　なので、ちょっと待ってください。",
+    "options": [
+      "1) 中",
+      "2) 際",
+      "3) 最中",
+      "4) うち"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "最中"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "突然道端に現れた　…★…　_______　　_______　 _______　あげた。",
+    "options": [
+      "1) 味はあっと",
+      "2) 見るなり",
+      "3) 大声を",
+      "4) ヘビの姿を"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "ヘビの姿を"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "いじめを受けて自殺したA君の遺書を読みながら、僕は　_______　　_______　 _______　…★…　になった。",
+    "options": [
+      "1) んばかり",
+      "2) 怒りで",
+      "3) 胸も",
+      "4) 張り裂け"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "んばかり"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "この作品は大工さんが　_______　　_______　…★… _______　魂の結晶だ。",
+    "options": [
+      "1) 技術と",
+      "2) わたって",
+      "3) 長年に",
+      "4) 鍛えた"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "鍛えた"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "わたしがこのような立派な賞をいただくなどとは　_______　　_______　…★… _______　。",
+    "options": [
+      "1) だに",
+      "2) に",
+      "3) 夢",
+      "4) 思わなかった"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "だに"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "真夏の日、　…★…　_______　　_______　 _______　水が乾いてしまう。",
+    "options": [
+      "1) 水を撒いた",
+      "2) 野菜畑に",
+      "3) 乾いた",
+      "4) そばから"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "乾いた"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "卒業試験はさぞ難しいだろうと思いきや　_______　。",
+    "options": [
+      "1) 意外に難しかった",
+      "2) 案の定難しかった",
+      "3) 意外にやさしかった",
+      "4) 案の定やさしかった"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "意外にやさしかった"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "海外転勤という会社辞令に背こうものなら　_______　。",
+    "options": [
+      "1) 首にされたくはない",
+      "2) 首にされるにあたらない",
+      "3) 首にされるにかぎる",
+      "4) 首にされかねない"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "首にされかねない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "この案は自分　_______　考えに考えた上でのものです。出来上がり次第、Eメールでお送りします。ご検討ください。",
+    "options": [
+      "1) ぞいに",
+      "2) に即して",
+      "3) をふまえ",
+      "4) なりに"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "なりに"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "こんな難しい問題に答えられる　_______　彼はやはり優秀な学生だ。",
+    "options": [
+      "1) とは",
+      "2) として",
+      "3) とも",
+      "4) とか"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "とは"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "女１　「おとといは大雤、昨日は車のパンク。旅行に来てからトラブル続きで嫌になるよね。」",
+    "options": [
+      "1) 女２　「本当だよ。最終日の　_______　　_______　…★… _______　。」",
+      "2) 何も",
+      "3) 今日こそ",
+      "4) ように",
+      "5) 起きません"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "ように"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "会社を辞めたいというあなたの気持ちは、　_______　　_______　…★… _______　、無断で仕事を休むのはよくないと思う。",
+    "options": [
+      "1) でも",
+      "2) が",
+      "3) ない",
+      "4) わからない"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "ない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "彼が日本へ去って　_______　　_______　 _______　…★…　だったのだと思うよ。",
+    "options": [
+      "1) いればこそ",
+      "2) 愛して",
+      "3) いったのは",
+      "4) 君のことを"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "いればこそ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "相手の立場を考えずに、一方的に自分の意見だけを言う人もいる。だが自分の意見　_______　…★…　_______　 _______　。相手の立場も尊重してこそ正常な人間関係が保てるというものである。",
+    "options": [
+      "1) ではない",
+      "2) というもの",
+      "3) だけを",
+      "4) 通せばよい"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "通せばよい"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "市民の　_______　　_______　…★… _______　などもってのほかだ。",
+    "options": [
+      "1) 警察官が",
+      "2) 守るべき",
+      "3) 強盗",
+      "4) 安全を"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "警察官が"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "箱の中身、________ にしよう。",
+    "options": [
+      "1) 見ないこと",
+      "2) 見なかったこと",
+      "3) 見ないもの",
+      "4) 見なかったもの"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "見なかったこと"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "京都 ________ 体験をしてみたいです。",
+    "options": [
+      "1) なり",
+      "2) なくして",
+      "3) ながらに",
+      "4) ならではの"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "ならではの"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "それは ________ 説得力のある考えだったが、なぜか私は納得しなかった。",
+    "options": [
+      "1) あえて",
+      "2) まさか",
+      "3) なかなか",
+      "4) かえって"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "なかなか"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "その看板が小さすぎて、よく見なかったら ________ 。",
+    "options": [
+      "1) 見逃すところだった",
+      "2) 見逃そうとした",
+      "3) 見逃したわけだ",
+      "4) 見逃さなくてはならなかった"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [
+      "見逃すところだった"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "EURO 2020中止という聞きたくない話が現実に ________ 。",
+    "options": [
+      "1) なったようだ",
+      "2) なりかけている",
+      "3) なりかねない",
+      "4) なってはならない"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "なりかねない"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "英語が話せなくて道を ________ 聞けない。",
+    "options": [
+      "1) 聞いては",
+      "2) 聞くには",
+      "3) 聞こうにも",
+      "4) 聞かずとも"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [
+      "聞こうにも"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "人生には、とにかく ________ わからないってことが多すぎる。",
+    "options": [
+      "1) やってるって",
+      "2) やってみなきゃ",
+      "3) やっちゃうのが",
+      "4) やっちゃおうと"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "やってみなきゃ"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "メキシコは北米自由貿易協定（ＮＡＦＴＡ）が ________ 、世界最大にして最も活力のある市場に、効率よく輸出を行うことができる。",
+    "options": [
+      "1) あってはなかっては",
+      "2) あろうとなかろうと",
+      "3) あるといいないといい",
+      "4) あるがまいが"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [
+      "あろうとなかろうと"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "先日も注文をいただきました。皆さん一口食べるだけで口を揃えて「もうほかのケーキは食べられない！」と言って下さるんです。本当に ________ 限りです。",
+    "options": [
+      "1) 嬉しそう",
+      "2) 嬉しくて",
+      "3) 嬉しかった",
+      "4) 嬉しい"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "嬉しい"
+    ],
+    "difficulty": 3
+  },
+  {
+    "section": "grammar",
+    "subsection": "sentence_completion",
+    "question_text": "トランプ大統領は個人情報が中国政府に ________ として、安全保障上の懸念を理由にティックトックの禁止措置を打ち出した。",
+    "options": [
+      "1) 流出してしまってはならない",
+      "2) 流出してしまいつつある",
+      "3) 流出してしまうところだ",
+      "4) 流出するおそれがある"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [
+      "流出するおそれがある"
+    ],
+    "difficulty": 3
+  }
+]

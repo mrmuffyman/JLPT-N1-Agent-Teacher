@@ -1,0 +1,3392 @@
+[
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "ケネディ殺害の容疑者は _______ に謎を残したままマフィアに撃たれて死亡した。",
+    "options": [
+      "1) 動機",
+      "2) 本音",
+      "3) 動力",
+      "4) 下心"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "いつ見つけても _______ の早いがんでは予後が悪く、遅いがんは予後がいい。早くても遅くても意味はないのです。",
+    "options": [
+      "1) 先進",
+      "2) 増進",
+      "3) 進出",
+      "4) 進行"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "インターネット広告 _______ と広告の効果の関係について考えてみよう。",
+    "options": [
+      "1) 値",
+      "2) 費",
+      "3) 料",
+      "4) 額"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "この数年間で千葉や隣接県では女児連れ去り事件が多発していた。まだ _______ 解決の案件もあるが、未遂に終わり、容疑者が逮捕されたケースもある。",
+    "options": [
+      "1) 非",
+      "2) 双",
+      "3) 未",
+      "4) 無"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "辞書を引いたら、最初に _______ されている語義だけでなく、すべての語義をざっと確認する習慣を付けましょう。",
+    "options": [
+      "1) 記載",
+      "2) 援用",
+      "3) 参照",
+      "4) 出典"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "専門学校で、デザインという仕事の難しさに _______ することになりました。",
+    "options": [
+      "1) 対決",
+      "2) 直面",
+      "3) 抵抗",
+      "4) 挑戦"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "この機械を _______ にはかなりの技術が必要だ。",
+    "options": [
+      "1) 使いこなす",
+      "2) 使いおわる",
+      "3) 使いはたす",
+      "4) 使いすてる"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "最近の青少年はしっかりしているようだが、精神的に _______ 面がある。",
+    "options": [
+      "1) しぶい",
+      "2) だるい",
+      "3) ゆるい",
+      "4) もろい"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "何回会議をやっても結論が出ないので、_______ いやになった。",
+    "options": [
+      "1) つくづく",
+      "2) わざわざ",
+      "3) ぞくぞくと",
+      "4) くれぐれも"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "不況の影響で、この地域の中小企業は _______ 倒産した。",
+    "options": [
+      "1) いまさら",
+      "2) ひたすら",
+      "3) のきなみ",
+      "4) ひいては"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "年をとると、だんだん新しい考え方が _______ にくくなる。",
+    "options": [
+      "1) うけあい",
+      "2) うけいれ",
+      "3) うけとり",
+      "4) うけもち"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "このアンケートに協力するかしないかは自由で、________ はしないということにしたい。",
+    "options": [
+      "1) 圧迫",
+      "2) 強制",
+      "3) 催促",
+      "4) 一致"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "アップルは１０億ドルの赤字に _______ し、１９９１年に７０ドルだった株価は１４ドルと低迷した。",
+    "options": [
+      "1) 転落",
+      "2) 減少",
+      "3) 緊縮",
+      "4) 締付"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "_______ のほうの女の子がファッションショーで見るみたいな優雅な足取りですばやく去った。",
+    "options": [
+      "1) 小売",
+      "2) 小銭",
+      "3) 小柄",
+      "4) 小児"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "ワシントン条約は、サイの角の国際取引を _______ いるが、ベトナムや中国への密輸はなくならない。",
+    "options": [
+      "1) 案じて",
+      "2) 禁じて",
+      "3) 報じて",
+      "4) 興じて"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "もちろん、こうしたロシアの動きを受けて、北極圏の他の国々も軍事面で北方を注視するようになり、_______ も北に移している。",
+    "options": [
+      "1) 軍隊力",
+      "2) 軍艦力",
+      "3) 軍事力",
+      "4) 軍備力"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "そのとき、かなたからサイレンの音が聞こえ、疲労 _______ が自分に重くのしかかるのを感じた。",
+    "options": [
+      "1) 力",
+      "2) 感",
+      "3) 覚",
+      "4) 性"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "密猟からサイを守るための _______ は、ほぼマイケルのような飼育家の肩にのしかかっているのが現状だ。",
+    "options": [
+      "1) 負担",
+      "2) 厄介",
+      "3) 積載",
+      "4) 干渉"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "体力が回復するまで二、三週間 _______ にして、抗生物質と流動食を与える必要がある。",
+    "options": [
+      "1) 沈静",
+      "2) 平和",
+      "3) 安静",
+      "4) 円満"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "この仕事には特別な資格はいらないが、日本語がある程度できることが _______ 。",
+    "options": [
+      "1) のぞましい",
+      "2) ふさわしい",
+      "3) まちどおしい",
+      "4) めざましい"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "彼は _______ 性格でみんなに好かれている。",
+    "options": [
+      "1) 明確な",
+      "2) 明解な",
+      "3) 明朗な",
+      "4) 明白な"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "首相の軽率な発言で、良好であった両国の関係が _______ 。",
+    "options": [
+      "1) きずきはじめた",
+      "2) きたえはじめた",
+      "3) きしみはじめた",
+      "4) きざみはじめた"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "わたしの秘書はとても _______ がいいので助かっている。",
+    "options": [
+      "1) てぎわ",
+      "2) しらべ",
+      "3) こころえ",
+      "4) うちわけ"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "この都市は、周辺から人が集まりすぎて _______ 状態だ。",
+    "options": [
+      "1) 過密",
+      "2) 窮屈",
+      "3) 不潔",
+      "4) 不服"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "無辜の者が _______ されるという不正義ほど理不尽なものはこの世に存在しない。",
+    "options": [
+      "1) 裁決",
+      "2) 所見",
+      "3) 審判",
+      "4) 処罰"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "Ｘ線撮影をして、_______ 出血の徴候がないことを確認した。",
+    "options": [
+      "1) 内",
+      "2) 上",
+      "3) 中",
+      "4) 下"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "この国内取引禁止措置は、近く _______ されるかもしれない。",
+    "options": [
+      "1) 解約",
+      "2) 解放",
+      "3) 解釈",
+      "4) 解除"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "店舗の大きさはブランドの価値を示すと社長は _______ した。",
+    "options": [
+      "1) 識別",
+      "2) 指摘",
+      "3) 認定",
+      "4) 束縛"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "波打ち _______ では、鳥たちが目を凝らしてエサをついばんでいる。",
+    "options": [
+      "1) 際",
+      "2) 辺",
+      "3) 側",
+      "4) 端"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "Suicaの _______ は、実は国鉄時代から進められてきた。",
+    "options": [
+      "1) 搾取",
+      "2) 収奪",
+      "3) 拓殖",
+      "4) 開発"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "国内取引を解禁することには _______ な反対論もある。",
+    "options": [
+      "1) 堅調",
+      "2) 強硬",
+      "3) 健全",
+      "4) 固体"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "これから、この経験を仕事に _______ いきたいと思う。",
+    "options": [
+      "1) 生かして",
+      "2) 慣れて",
+      "3) 使って",
+      "4) 努力して"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "最近仕事が忙しくて、社員は _______ 気味だ。",
+    "options": [
+      "1) 過多",
+      "2) 過剰",
+      "3) 過労",
+      "4) 過密"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "周囲の人々の気持ちに _______ して対策を考えるべきだ。",
+    "options": [
+      "1) 気配",
+      "2) 配慮",
+      "3) 配置",
+      "4) 分配"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "知らない漢字でも、その部首を見て意味を _______ できることがある。",
+    "options": [
+      "1) 予知",
+      "2) 予言",
+      "3) 推進",
+      "4) 類推"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "たいこの音が聞こえてきて、祭りの _______ がいちだんと盛り上がってきた。",
+    "options": [
+      "1) ブーム",
+      "2) ポーズ",
+      "3) ムード",
+      "4) リード"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "自然保護を _______ に入れた開発計画が大事だ。",
+    "options": [
+      "1) 思考",
+      "2) 想像",
+      "3) 促進",
+      "4) 考慮"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "科学技術の歴史からみると、コンピューターの発明は _______ できごとだった。",
+    "options": [
+      "1) 画期的な",
+      "2) 周期的な",
+      "3) 定期的な",
+      "4) 末期的な"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "高い木に登っている子供が落ちはしないかと、大人は _______ して見ている。",
+    "options": [
+      "1) はらはら",
+      "2) ひらひら",
+      "3) ぶかぶか",
+      "4) ふらふち"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "大型の台風が近づいているので、きょうは出発を _______ ことにした。",
+    "options": [
+      "1) 見はからう",
+      "2) 見ならう",
+      "3) 見のがす",
+      "4) 見あわせる"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "あれ、まだ家にいたんですか。_______ もう出かけたのだと思っていました。",
+    "options": [
+      "1) きっかり",
+      "2) てっきり",
+      "3) じっくり",
+      "4) きっちり"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "けがをしたが、その場ですぐ _______ 処置をしたので、大事にはいたらなかった。",
+    "options": [
+      "1) 救援",
+      "2) 救助",
+      "3) 応急",
+      "4) 応援"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "年をとったせいか、何をするのも _______ 。",
+    "options": [
+      "1) まぎらわしい",
+      "2) なやましい",
+      "3) みすぼらしい",
+      "4) わずらわしい"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "この古い寺の庭は _______ がある。",
+    "options": [
+      "1) おおすじ",
+      "2) おもむき",
+      "3) おとも",
+      "4) おそれ"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "計画がうまく行くように、みんなで作戦を _______ 。",
+    "options": [
+      "1) こめた",
+      "2) ねった",
+      "3) ほどこした",
+      "4) あつらえた"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "テレビ番組の表現が差別的だったので、さっそく放送局に _______ した。",
+    "options": [
+      "1) 協議",
+      "2) 決議",
+      "3) 抗議",
+      "4) 物議"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "仕事はできるだけ早めに始めるように _______ いる。",
+    "options": [
+      "1) いどんで",
+      "2) とりくんで",
+      "3) こころがけて",
+      "4) はかどって"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "田中さんは目上の人にはていねいだが、下の人にはとても _______ なる。",
+    "options": [
+      "1) おろかに",
+      "2) おろそかに",
+      "3) ぞんざいに",
+      "4) つきなみに"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "始めて会った瞬間、_______ 的にこの人とはうまくいくと思った。",
+    "options": [
+      "1) 主観",
+      "2) 悲観",
+      "3) 予感",
+      "4) 直感"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "彼は仕事に対する _______ があまい。",
+    "options": [
+      "1) 常識",
+      "2) 知識",
+      "3) 認識",
+      "4) 見識"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "彼は将来 _______ 小説家だ。",
+    "options": [
+      "1) 有効な",
+      "2) 有利な",
+      "3) 有益な",
+      "4) 有望な"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "彼は _______ 勢いで仕事を片付けていった。",
+    "options": [
+      "1) もうれつな",
+      "2) ものずきな",
+      "3) だいたんな",
+      "4) たくみな"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "この深刻な不況の中で、_______ 見通しを持つ人は少ない。",
+    "options": [
+      "1) 間接的な",
+      "2) 平均的な",
+      "3) 楽観的な",
+      "4) 伝統的な"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "人間関係でこんなに苦労するなら、_______ この会社をやめてしまおう。",
+    "options": [
+      "1) いっこうに",
+      "2) いっしんに",
+      "3) いったい",
+      "4) いっそ"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "建物に入るのに、いちいち証明書を見せなければならないので、本当に _______ 。",
+    "options": [
+      "1) わずらわしい",
+      "2) まちどおしい",
+      "3) みすぼらしい",
+      "4) はなはだしい"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "この選手は _______ が足りないので、いつも最後に負けてしまう。",
+    "options": [
+      "1) はげみ",
+      "2) はずみ",
+      "3) ねばり",
+      "4) むすび"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "田中さんは一生信念を　_______ 。",
+    "options": [
+      "1) はたした",
+      "2) うちこんだ",
+      "3) やりとげた",
+      "4) つらぬいた"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "投票日は明日だが、彼が当選するのはほぼ _______ だろう。",
+    "options": [
+      "1) 確実",
+      "2) 的確",
+      "3) 確保",
+      "4) 正確"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "この団体は国際交流に寄与することを目的として、昨年 _______ した。",
+    "options": [
+      "1) 発足",
+      "2) 発生",
+      "3) 発作",
+      "4) 発進"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "若さを _______ にはどうすればいいか、その人に聞いてみたい。",
+    "options": [
+      "1) ためる",
+      "2) たやす",
+      "3) たもつ",
+      "4) たよる"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "堀さんは _______ が広いから、それについての専門家を紹介してもらうといい。",
+    "options": [
+      "1) くち",
+      "2) かお",
+      "3) まゆ",
+      "4) みみ"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "畑に _______ コムギが芽を出した。",
+    "options": [
+      "1) ました",
+      "2) まった",
+      "3) まいた",
+      "4) まげた"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "林さんは、いつも _______ 洋服を着ているので、みんなのあこがれの的だ。",
+    "options": [
+      "1) エレガントな",
+      "2) コントロールな",
+      "3) ナンセンスな",
+      "4) プラスチックな"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "有利な証言をしてくれとたのんだが、_______ ことわられた。",
+    "options": [
+      "1) がっくりと",
+      "2) きっかりと",
+      "3) きっぱりと",
+      "4) くっきりと"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "佐藤さんは、ホテルの予約が難しいと聞いただけで、_______ 旅行をあきらめた。",
+    "options": [
+      "1) あっさり",
+      "2) うんざり",
+      "3) げっそり",
+      "4) じっくり"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "彼は朗らかな人で、_______ のある話し方で、職場の雰囲気を明るくしてくれる。",
+    "options": [
+      "1) ユーモア",
+      "2) ニュアンス",
+      "3) チャンス",
+      "4) タイミング"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "洪水で鉄道が不通になり、復旧の _______ はまだ立っていない。",
+    "options": [
+      "1) ほど",
+      "2) まと",
+      "3) あと",
+      "4) めど"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "そんなことをすると、_______ を疑われますよ。",
+    "options": [
+      "1) 良性",
+      "2) 良好",
+      "3) 良質",
+      "4) 良識"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "仕事の _______ にほかの用事をすませました。",
+    "options": [
+      "1) 合間",
+      "2) 手間",
+      "3) 空間",
+      "4) 仲間"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "ご注文内容にかかわらず、送料は全国　_______　２５０円です。",
+    "options": [
+      "1) いちがい",
+      "2) いちりつ",
+      "3) いっさい",
+      "4) いちめん"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "事故で電車が止まって遅刻しそうになったが、バスに乗り換えたので、_______ 間に合った。",
+    "options": [
+      "1) おのずから",
+      "2) かろうじて",
+      "3) やむをえず",
+      "4) ことによると"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "高齢者の人口が急に増えて、お年寄りを介護する人材の _______ が間に合わない。",
+    "options": [
+      "1) 生育",
+      "2) 成熟",
+      "3) 生長",
+      "4) 養成"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "病院は日曜と祝日は休みだが、_______ の場合は診てもらえる。",
+    "options": [
+      "1) 異常",
+      "2) 緊急",
+      "3) 多忙",
+      "4) 不意"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "あの店員は、来たばかりのころは自信なさそうに _______ していたが、今はすっかり落ち着いた。",
+    "options": [
+      "1) いやいや",
+      "2) おどおど",
+      "3) ぐずぐず",
+      "4) だらだら"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "サッカーの試合に優勝したとき、胸に熱いものが _______ きた。",
+    "options": [
+      "1) こぼれて",
+      "2) こみあげて",
+      "3) そそいで",
+      "4) ながれて"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "大気汚染の対策として、車の排気ガス _______ が強化された。",
+    "options": [
+      "1) 規制",
+      "2) 規格",
+      "3) 規模",
+      "4) 規約"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "疲れているようですから、自宅で十分に _______ を取ってください。",
+    "options": [
+      "1) 休日",
+      "2) 休業",
+      "3) 休養",
+      "4) 休憩"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "この決議は _______ 一致で採択された。",
+    "options": [
+      "1) 満足",
+      "2) 満員",
+      "3) 満身",
+      "4) 満場"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "鈴木さんは _______ がいいから、どんな洋服でもよく似合う。",
+    "options": [
+      "1) スタイル",
+      "2) スマート",
+      "3) ストップ",
+      "4) スタミナ"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "いくら努力しても成果があがらないので、_______ なってきた。",
+    "options": [
+      "1) とうとく",
+      "2) むなしく",
+      "3) ひさしく",
+      "4) たやすく"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "電車の中で突然気分が悪くなったが、親切な人が _______ してくれた。",
+    "options": [
+      "1) 救済",
+      "2) 養護",
+      "3) 介抱",
+      "4) 奨励"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "母は病気のせいで食べるものにいろいろ _______ がある。",
+    "options": [
+      "1) 拘束",
+      "2) 制限",
+      "3) 束縛",
+      "4) 統制"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "このいすは _______ はいいが、すわり心地が悪い。",
+    "options": [
+      "1) モデル",
+      "2) ジャンル",
+      "3) デザイン",
+      "4) デッサン"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "この辞書は、今いちばん　_______ がある日本語の辞書と言われている。",
+    "options": [
+      "1) 威力",
+      "2) 迫力",
+      "3) 権威",
+      "4) 権限"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "真の国際交流とは何かを考えなければならない _______ にきている。",
+    "options": [
+      "1) 期間",
+      "2) 期限",
+      "3) 時間",
+      "4) 時期"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "台風の進路がそれたので、被害は _______ 。",
+    "options": [
+      "1) のがした",
+      "2) しのいだ",
+      "3) まぬがれた",
+      "4) よけた"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "彼の話は焦点が _______ いて、理解しにくい。",
+    "options": [
+      "1) ほどけて",
+      "2) ぼやけて",
+      "3) とぼけて",
+      "4) ぼやいて"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "山田さんは、きょうのこの会のために、_______ 遠くから来てくださいました。",
+    "options": [
+      "1) たっぷり",
+      "2) わざわざ",
+      "3) じっくり",
+      "4) つくづく"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "うちの子は運転が乱暴で、事故を起こすのではないかと、わたしはいつも _______ している。",
+    "options": [
+      "1) おどおど",
+      "2) しみじみ",
+      "3) はらはら",
+      "4) ぼつぼつ"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "平行な二つの直線は決して _______ 。",
+    "options": [
+      "1) まじえない",
+      "2) まじらない",
+      "3) まざらない",
+      "4) まじわらない"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "小さな子が一人で留守番をするなんて、さぞ _______ ことだろう。",
+    "options": [
+      "1) うっとうしい",
+      "2) こころぼそい",
+      "3) なさけない",
+      "4) ものたりない"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "駅前の再開発工事は、順調にいけば来年の10月に完了する _______ だ。",
+    "options": [
+      "1) 見合い",
+      "2) 見込み",
+      "3) 見積もり",
+      "4) 見晴らし"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "高速道路で制限速度を50キロ _______ して走り、スピード違反でつかまった。",
+    "options": [
+      "1) アップ",
+      "2) オーバー",
+      "3) マーク",
+      "4) チェンジ"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "森林の木を _______ に切ると、災害が起きやすくなる。",
+    "options": [
+      "1) 非公開",
+      "2) 無計画",
+      "3) 不平等",
+      "4) 未開発"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "朝の _______ 空気を胸一杯に吸った。",
+    "options": [
+      "1) すがすがい",
+      "2) わかわかしい",
+      "3) まなぱなしい",
+      "4) なれなれしい"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "非常時には、 _______ 行動が要求される。",
+    "options": [
+      "1) 切実な",
+      "2) 敏感な",
+      "3) 迅速な",
+      "4) 頻繁な"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "外国での生活に _______ できない。",
+    "options": [
+      "1) 反応",
+      "2) 応用",
+      "3) 適応",
+      "4) 応答"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "疲れていたせいか、ゆうべは _______ 眠れました。",
+    "options": [
+      "1) ぐったり",
+      "2) ぐっすり",
+      "3) げっそり",
+      "4) こっそり"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "田中さんの結婚パーティーは、とても _______ だった。",
+    "options": [
+      "1) なごやか",
+      "2) ゆるやか",
+      "3) おろそか",
+      "4) しなやか"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "政府が、この問題にどう _______ しましたか？",
+    "options": [
+      "1) 対面",
+      "2) 対比",
+      "3) 対処",
+      "4) 対等"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "海外で買ってきた物を空港で _______ されることがある。",
+    "options": [
+      "1) 収集",
+      "2) 収容",
+      "3) 徴収",
+      "4) 没収"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "話し合いは _______ 終わった。",
+    "options": [
+      "1) 健全に",
+      "2) 寛容に",
+      "3) 精巧に",
+      "4) 円満に"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "事件を解決するため、_______ を探しているところだ。",
+    "options": [
+      "1) めど",
+      "2) きざし",
+      "3) しかけ",
+      "4) てがかり"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "選挙の投票は権利でもあるが義務でもある。かんたんに _______ してはいけない。",
+    "options": [
+      "1) 棄権",
+      "2) 欠席",
+      "3) 廃棄",
+      "4) 放置"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "並んで順番を待っている人の列に　_______ 、文句を言われた。",
+    "options": [
+      "1) おしこんだら",
+      "2) のりこんだら",
+      "3) ふみこんだら",
+      "4) わりこんだら"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "この工場で働く人々の技術的 _______ はたいへん高い。",
+    "options": [
+      "1) ラベル",
+      "2) レベル",
+      "3) ドリル",
+      "4) ダブル"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "仕業",
+    "options": [
+      "1) 店のシャッターのいたずら書きは、近所に住む子供の仕業だった。",
+      "2) この公園にはいつもきれいな花が植えてあるけど、誰の仕業なんだろう。",
+      "3) まだ仕事に慣れていないんだから、彼の仕業を責めてもしかたがない。",
+      "4) おぼれている子どもを見つけたときの林さんの仕業は、本当に立派だった。"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "勘弁",
+    "options": [
+      "1) 部長の前で課長が勘弁してくれた。",
+      "2) それだけはご勘弁をお願いします。",
+      "3) 数字を勘弁することが煩わしいですよ。",
+      "4) 鈴木さんは本当に勘弁に長けていますね。"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "満たない",
+    "options": [
+      "1) 私が生まれたのは、人口５００人に満たない小さな村です。",
+      "2) 会議資料が３人分満たないから、コピーしてきて。",
+      "3) どうがんばっても、英語力では田中さんに満たない。",
+      "4) 当店のサービスについて何か満たない点があればご記入ください。"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "運輸",
+    "options": [
+      "1) 発電所は発電と同時に電気運輸の役目も果たす。",
+      "2) わたしの仕事は喫茶店のコーヒーの運輸です。",
+      "3) ロケットは超大型トラックで発射場へ運輸する。",
+      "4) 彼は一心に運輸会社の経営に取り組んでいます。"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "柔軟",
+    "options": [
+      "1) 上がり続けていた株価が、柔軟に下がってしまった。",
+      "2) 社会の変化に柔軟に対応することが欠かせない。",
+      "3) 途中、タイヤが急にパンクして、車が柔軟になった。",
+      "4) 海水を食料用の柔軟水に転換する技術を導入する。"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "おとろえる",
+    "options": [
+      "1) ３時間もテニスをやって、すっかり体がおとろえてきた。",
+      "2) 天気がおとろえてきて、あすは雨になるだろう。",
+      "3) この橋はだいぶおとろえたので、修繕しよう。",
+      "4) 一晩吹き捲った台風も朝になると、おとろえた。"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "見込み",
+    "options": [
+      "1) 今日はこれから取引先に打ち合わせに行く見込みです。",
+      "2) 周囲の見込みに応えて、すばらしい仕事を成し遂げた。",
+      "3) 田中さんは、来週には退院の見込みです。",
+      "4) 見込みもしないところで昔の友人に会った。"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "斡旋",
+    "options": [
+      "1) 日本ではホームステイを斡旋する業者が増えている。",
+      "2) 頭の斡旋が悪くて話題についていけないときもある。",
+      "3) 外国人の友人ができて、英会話を斡旋するチャンスが広がる。",
+      "4) 新人は斡旋して電話を取るべきだ。"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "復旧",
+    "options": [
+      "1) 長く待たされたが、雨で中断された野球の試合がもうすぐ復旧するらしい。",
+      "2) あの二人はけんかしても必ず復旧するので、本当は仲がいいのだろう。",
+      "3) 今年の冬はひどい風邪をひいてしまい、仕事になかなか復旧できなかった。",
+      "4) 昨夜から停電が続いていたが、先ほど１２時間振りにようやく復旧した。"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "あたかも",
+    "options": [
+      "1) 難しいが、あたかも不可能ではないと思っている。",
+      "2) 火はあたかも８階に燃え広がってしまった。",
+      "3) あたかも自分が体験したように語っている。",
+      "4) その問題にあたかも決着をつけようじゃないか。"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "コメント",
+    "options": [
+      "1) 授業中、先生は助詞の使い分けを細かくコメントしてくださった。",
+      "2) 悩みや困ることがあったら、たいてい親にコメントする。",
+      "3) 災害直後に出された大臣のコメントは市民の怒りを買った。",
+      "4) 日本の電気製品のコメントは分厚くて、内容も細かすぎる。"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "ちやほや",
+    "options": [
+      "1) いい成績を取ったから、父からちやほやをもらった。",
+      "2) 人にちやほやされるのは悪い気がしない。",
+      "3) 田中さんは一人っ子なので、ちやほやに育った。",
+      "4) 彼は上司に会うたびに、頭を下げてちやほやを送る。"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "対応",
+    "options": [
+      "1) ビジネスの電話対応はたやすい仕事ではない。",
+      "2) 日曜日と祝日とが対応になったら、翌日も休みとなる。",
+      "3) 両国関係のいかんは将来につながるので、慎重に対応すべきだ。",
+      "4) 青春期の子供は親の言うことに対応するのは当たり前のことだ。"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "意欲",
+    "options": [
+      "1) 周りの意見や世間の風潮に流されず自分の意欲で進路を決める。",
+      "2) 生徒の学ぶ意欲を引き出すことが大きな課題だ。",
+      "3) 本当の自由とは自らを束縛する意欲から解放されることだ。",
+      "4) 契約の内容はお客様の意欲に沿ったものである。"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "怠る",
+    "options": [
+      "1) 昨日、会社を怠って映画を見に行ってしまった。",
+      "2) 忙しいときは料理を怠って、買ってきた弁当で済ますこともある。",
+      "3) 彼はどんな苦労も怠らずに、いつも積極的に仕事に取り組んでいる。",
+      "4) 成功を勝ち取るためには、日々の努力を怠ってはいけない。"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "おいる",
+    "options": [
+      "1) あの人はおいているように見えるが、実際は５０歳未満だ。",
+      "2) 科学肥料を施しすぎて、土地が年々においてしまう。",
+      "3) 彼の業績は永遠においることなく、語り継がれる。",
+      "4) 年は若いが、考え方がおいている若者もいる。"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "総じて",
+    "options": [
+      "1) わかりやすい説明だったので、総じて理解できました。",
+      "2) 私は子どものころから総じて眼鏡をかけています。",
+      "3) 今年は、各店舗の売り上げが総じて伸びている。",
+      "4) 昨日のセミナーの参加者は、総じて２００名だった。"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "人一倍",
+    "options": [
+      "1) 村田さんが自分の会社を持てたのは、これまで人一倍努力してきたからだ。",
+      "2) あの人は大切なお客様なので、人一倍上等なワインでもてなしたい。",
+      "3) 弟は子供のころから体が大きくて、身長はいつもクラスで人一倍だった。",
+      "4) タレントの中村さんの司会が好評で、この番組の視聴率は人一倍だ。"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "抱え込む",
+    "options": [
+      "1) 何度も繰り返して覚えることで、記憶をしっかり抱え込むことができる。",
+      "2) 問題が生じたら、一人で抱え込まず、上司や同僚に相談するといい。",
+      "3) この塾は、今年度から生徒を３０人まで抱え込むことができるようになった。",
+      "4) 母はわたしが子供のころに描いた絵を、今まで大事に抱え込んでくれていた。"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "うぬぼれる",
+    "options": [
+      "1) 湖の周りを散歩していたら、うぬぼれそうになっている男を見かけた。",
+      "2) 今日は特にすることもなくパソコン遊びにうぬぼれている。",
+      "3) 自分の長所にうぬぼれてはならないし、自分の短所に劣等感を持つ必要もない。",
+      "4) 私がうぬぼれるとき、彼はいつも暖かく力強く励ましてくれる。"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "「円滑に」問題の解決を図るため、ここはひとつ妥協してください。",
+    "options": [
+      "1) スムーズに",
+      "2) エレガントに",
+      "3) クールに",
+      "4) ユニークに"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "会議に遅れて「決まり悪そうに」部屋に入ってきた。",
+    "options": [
+      "1) 気持ち悪そうに",
+      "2) 恥ずかしそうに",
+      "3) 頑固そうに",
+      "4) 図々しそうに"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "この部屋にある家具は、どれも「簡素な」デザインのものだった。",
+    "options": [
+      "1) クールな",
+      "2) モダンな",
+      "3) ユニークな",
+      "4) シンプルな"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "たっぷり愛情を込めた手作りのケーキに「まさる」おやつはない。",
+    "options": [
+      "1) すぐれる",
+      "2) すたれる",
+      "3) おそれる",
+      "4) あきれる"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "今回の開発計画は、これまでのものとは「スケール」が違う。",
+    "options": [
+      "1) 方針",
+      "2) 規模",
+      "3) 目的",
+      "4) 意義"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "今、会社で上に立つ人に求められているは「指導力」だと思う。",
+    "options": [
+      "1) パフォーマンス",
+      "2) テクノロジー",
+      "3) リーダーシップ",
+      "4) クローズアップ"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "選挙が近づいてきたので、政治家の「動き」が大分激しくなってきた。",
+    "options": [
+      "1) 運動",
+      "2) 騒動",
+      "3) 作動",
+      "4) 起動"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "高橋選手は今年の大会への参加を「断念した」らしい。",
+    "options": [
+      "1) きめた",
+      "2) あきらめた",
+      "3) ことわった",
+      "4) のぞんだ"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "三日坊主を克服して、自分の夢を「かなえる」ように頑張る。",
+    "options": [
+      "1) おわらせる",
+      "2) じょうしょうさせる",
+      "3) みつけられる",
+      "4) じつげんさせる"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "友人は「しきりに」うなずきながら話を聞いていた。",
+    "options": [
+      "1) 小さく",
+      "2) 時々",
+      "3) 大きく",
+      "4) 何度も"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "議会に提出された条例は、賛成多数で　_______　された。",
+    "options": [
+      "1) 判別",
+      "2) 採取",
+      "3) 選出",
+      "4) 可決//"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "目先の利益に　_______　、みんなのためになる道を選ぶべきだ。",
+    "options": [
+      "1) 奪われず",
+      "2) 巻き込まれず",
+      "3) 捕われず",
+      "4) 催されず"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "_______　客を対象にVIP会員制度を設け、特別な割引を行う店が多くなった。",
+    "options": [
+      "1) 連中",
+      "2) 常連",
+      "3) 相棒",
+      "4) 愛顧"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "少し歩いて振り返ると、彼女の姿は人込みに　_______　消えていた。",
+    "options": [
+      "1) 捲って",
+      "2) 混ぜて",
+      "3) 紛れて",
+      "4) 交えて"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "スタッフの　_______　な態度でお客様の不満が爆発した。",
+    "options": [
+      "1) ぞんざい",
+      "2) しんけん",
+      "3) おおげさ",
+      "4) ていねい"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "朝から頭痛がひどかったが、薬を飲んだら、だいぶ痛みが　_______　きた。",
+    "options": [
+      "1) 弱って",
+      "2) 和らいで",
+      "3) 薄まって",
+      "4) 安らいで"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "失恋した彼は　_______　心を抱いて日々を送ってきたそうだ。",
+    "options": [
+      "1) なめらかな",
+      "2) おろそかな",
+      "3) うつろな",
+      "4) おろか"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "会社に　_______　をつけて、別のところへ移った。",
+    "options": [
+      "1) 口切り",
+      "2) 皮切り",
+      "3) 見切り",
+      "4) 仕切り"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "遊び疲れた子供が大きな態の縫いぐるみに　_______　、眠っている。",
+    "options": [
+      "1) 寄り添って",
+      "2) 取り寄せて",
+      "3) 押し寄せて",
+      "4) 寄り掛かって"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "正規の　_______　を経て、商品を仕入れる。",
+    "options": [
+      "1) ルート",
+      "2) ルール",
+      "3) レギュラー",
+      "4) ルーツ"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "このままでは交渉がまとまらないので、互いに　_______　せざるをえない。",
+    "options": [
+      "1) 同調",
+      "2) 妥協",
+      "3) 和解",
+      "4) 融合"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "出かけに靴紐が切れるなんて　_______　でもない。",
+    "options": [
+      "1) 運",
+      "2) 機",
+      "3) 因縁",
+      "4) 縁起"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "遊んでいる人が優遇されるなんて、　_______　だ。",
+    "options": [
+      "1) 理不尽",
+      "2) いい加減",
+      "3) 打ち消し",
+      "4) 物好き"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "人間は一般の動物より　_______　もので、何でもほしがる。",
+    "options": [
+      "1) ものたりない",
+      "2) なにげない",
+      "3) こころづよい",
+      "4) よくぶかい"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "市役所のロビーで、アマチュア写真家による写真展が　_______　います。",
+    "options": [
+      "1) 施されて",
+      "2) 催されて",
+      "3) 設けられて",
+      "4) 挙げられて"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "この会社の営業部では、社員一人一人に毎週厳しい　_______　が課されている。",
+    "options": [
+      "1) キャリア",
+      "2) ノルマ",
+      "3) チーフ",
+      "4) コスト"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "世の中の人間関係は　_______　付き合いに疲れる。",
+    "options": [
+      "1) ひらたくて",
+      "2) たやすくて",
+      "3) 煩わしくて",
+      "4) 切なくて"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "インターネットの普及による活字離れは非常に　_______　問題だと思う。",
+    "options": [
+      "1) めめしい",
+      "2) ゆゆしい",
+      "3) とうとい",
+      "4) しぶとい"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "過去にもこれに　_______　ケースがたくさんあった。",
+    "options": [
+      "1) 類する",
+      "2) 値する",
+      "3) 即する",
+      "4) 称する"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "家が揺れたので　_______　地震かと思ったが、大きなトラックが通ったのだった。",
+    "options": [
+      "1) じっくり",
+      "2) てっきり",
+      "3) きっかり",
+      "4) がっちり"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "「案の定」、川西さんは来なかった。",
+    "options": [
+      "1) なぜか",
+      "2) やはり",
+      "3) あいにく",
+      "4) たしか"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "暑さを「凌ぐ」ために、多くの人が都会を離れて山や海で過ごしている。",
+    "options": [
+      "1) つのる",
+      "2) ふせぐ",
+      "3) いのる",
+      "4) ふさぐ"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "祖父がなくなったとたん、遺産をめぐって兄弟の間で「浅ましい」争いが始まった。",
+    "options": [
+      "1) まぎらわしい",
+      "2) なやましい",
+      "3) なげかわしい",
+      "4) ややこしい"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "こんなに「けなされる」とは思ってもみなかった。",
+    "options": [
+      "1) 悪く言われる",
+      "2) 高く評価される",
+      "3) 反対される",
+      "4) 喜ばれる"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "直木賞を受賞したことは一人前の作家として認められた「あかし」だ。",
+    "options": [
+      "1) 契機",
+      "2) 証明",
+      "3) 象徴",
+      "4) 根本"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "秘める",
+    "options": [
+      "1) あの人はクールに見えるが、実は情熱を内に秘めている。",
+      "2) 来月転職することは会社のみんなにはまだ秘めている。",
+      "3) 彼が授業中に変な顔をしたので、笑いを秘めるのが大変だった。",
+      "4) チームで仕事をする上では、多少の不満は秘める必要もある。"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "タイムリー",
+    "options": [
+      "1) タイムリーに処置をしなかったのが火事になった原因とされている。",
+      "2) ふらふらしているうちに、願ってもないタイムリーを見逃した。",
+      "3) 彼のタイムリーな発信で、奥さんがかんかんに怒った。",
+      "4) チケットを手に入れるために、知り合いにタイムリーしてみた。"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "質素",
+    "options": [
+      "1) この物は質素がよくないので、買う人が少ないわけだ。",
+      "2) いろいろな本を読むことによって、質素な人間になる。",
+      "3) 彼女は質素な性格で、めったに人の前で怒らない。",
+      "4) 定年のあと、夫婦二人は毎日質素に暮らしている。"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "携わる",
+    "options": [
+      "1) 来年、高校を受験するので、現在受験勉強に携わっています。",
+      "2) わたしは企業で薬品の開発に携わっており、日々研究に追われている。",
+      "3) 仕事を辞めて自由な時間ができたので、新しい趣味に携わりはじめた。",
+      "4) 今日は午前中は来客と面会し、午後は２時間企画会議に携わる予定だ。"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "一連",
+    "options": [
+      "1) この一連の事件の犯人はまだ逮捕されていない。",
+      "2) その地域は地震が多発する一連地帯である。",
+      "3) ネットの普及により、世界が一連になれる。",
+      "4) この写真を見ると、思い出の一連が思い浮かんだ。"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "今日の対談は、サッカー選手と物理学者という　_______　の組み合わせで行われる。",
+    "options": [
+      "1) 異色",
+      "2) 大差",
+      "3) 変形",
+      "4) 遠隔"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "横から急に車が飛び出してきたので、　_______　よけた。",
+    "options": [
+      "1) わくわく",
+      "2) のびのび",
+      "3) とっくに",
+      "4) とっさに"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "相手の顔をじっと　_______　のは失礼な行為だとされている。",
+    "options": [
+      "1) 見当たる",
+      "2) 見詰める",
+      "3) 見掛ける",
+      "4) 見付ける"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "今日の演奏会も　_______　１曲を残すのみとなった。",
+    "options": [
+      "1) ランク",
+      "2) ラスト",
+      "3) ベスト",
+      "4) ライン"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "少子高齢化対策に予算を　_______　。",
+    "options": [
+      "1) 割り切る",
+      "2) 割り込む",
+      "3) 割り当てる",
+      "4) 割り引く"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "「先方」に確認した上で、企画書の内容を決定した。",
+    "options": [
+      "1) 専門家",
+      "2) 全員",
+      "3) 相手",
+      "4) 上司"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "企画会議は長時間に及んだが、「月並み」な案しか出なかった。",
+    "options": [
+      "1) 慣例",
+      "2) 習慣",
+      "3) 平常",
+      "4) 平凡"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "スミスさんは３３歳でプロゴルファーを「引退する」と公表した。",
+    "options": [
+      "1) しりぞく",
+      "2) つっこむ",
+      "3) おいつく",
+      "4) はらいもどす"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "彼女は語学の「センス」があるので、日本語の上達も早い。",
+    "options": [
+      "1) 感想",
+      "2) 関心",
+      "3) 感激",
+      "4) 感覚"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "そのことが一番「気掛かり」でした。",
+    "options": [
+      "1) 残念",
+      "2) 意外",
+      "3) 心配",
+      "4) 不満"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "A社は銀行からの支援によって経営の悪化を何とか　_______　ことができた。",
+    "options": [
+      "1) 投げ出す",
+      "2) 吸い上げる",
+      "3) 打ち切る",
+      "4) 食い止める"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "_______　が強いだけに、かえって打撃も大きい。",
+    "options": [
+      "1) けだもの",
+      "2) てのひら",
+      "3) うぬぼれ",
+      "4) ずぶぬれ"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "それは始めから終わりまで、笑い　_______　の喜劇映画だった。",
+    "options": [
+      "1) とおり",
+      "2) どおし",
+      "3) つらぬき",
+      "4) つがなり"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "_______　献金の責任が現在追及されている。",
+    "options": [
+      "1) 闇",
+      "2) 裏",
+      "3) 暗",
+      "4) 後ろ"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "出席率の低い者は、　_______　なく厳しく対応します。",
+    "options": [
+      "1) 何不自由",
+      "2) 未練",
+      "3) 勘弁",
+      "4) 容赦"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "耐えがたい",
+    "options": [
+      "1) 今年の夏は例年になく気温が上がり、毎日耐えがたい暑さが続いている。",
+      "2) このお菓子は湿気に耐えがたいので、開封したら早めに食べたほうがいい。",
+      "3) そんなぜいたくな暮らしをしていたら、すぐに貯金が耐えがたくなるだろう。",
+      "4) この自転車は何度も修理して使っていたが、もう耐えがたいようだ。"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "違和感",
+    "options": [
+      "1) 今日は天候に違和感があるから、崩れるだろう。",
+      "2) 違和感がした人だから、親しみやすく付き合える。",
+      "3) この言葉をこの文に使うと、なんだか違和感を感じる。",
+      "4) 気が短い妻とけんかなんかしたら、怒られる違和感がある。"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "ちょくちょく",
+    "options": [
+      "1) 安全運転をちょくちょく心がけております。",
+      "2) 田中の祖母は今年百歳だが、ちょくちょく元気だ。",
+      "3) お母さんが作った料理はちょくちょくおいしい。",
+      "4) 彼はちょくちょくこの店に来るので、近いうちに会えると思う。"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "まちまち",
+    "options": [
+      "1) 戦争で、一家はあちこちにまちまちしてしまった状態だった。",
+      "2) 学生の国籍はまちまちで、中国人もいればアメリカ人もいる。",
+      "3) みんなは首を長くして、まちまちでバスの来るのを待っていた。",
+      "4) そのアパートは大きくて、商品にはまちまちがある。"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "斡旋",
+    "options": [
+      "1) 寝たきりの老人を斡旋するのはたいへんな仕事だ。",
+      "2) ガイドさんは観光客にその土地の歴史を斡旋した。",
+      "3) この土地にうといわたしは就職の斡旋を友人に頼んだ。",
+      "4) 激しく流れている水は大きな斡旋を巻いている。"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "急激な為替変動が企業の業績を大きく　_______　いる。",
+    "options": [
+      "1) 揺らいで",
+      "2) 揺れて",
+      "3) 揺さぶって",
+      "4) 動いて"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "長い会議は時間の　_______　だ。",
+    "options": [
+      "1) ロープ",
+      "2) ロス",
+      "3) ルーズ",
+      "4) ローン"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "カタカナの「ソ」と「リ」は　_______　ので、名前を書くときは気をつけてください。",
+    "options": [
+      "1) 悩ましい",
+      "2) 疑わしい",
+      "3) まぎらわしい",
+      "4) わずらわしい"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "田中社長は昨年より　_______　社長の後を継ぎ、社長に就任されました。",
+    "options": [
+      "1) 先祖",
+      "2) 先代",
+      "3) 先頭",
+      "4) 先行"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "情況が　_______　動いて、この試合はどちらが勝つか分からない。",
+    "options": [
+      "1) めまぐるしく",
+      "2) おくゆかしく",
+      "3) まばゆく",
+      "4) すえながく"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "事件発生の連絡を受け、記者たちは急いで現場に _______ 。",
+    "options": [
+      "1) 寄りかかった",
+      "2) 駆けつけた",
+      "3) 結びついた",
+      "4) 突っ込んだ"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "突然の　_______　にスタッフ一同は、驚きと喜びに沸いていた。",
+    "options": [
+      "1) 広報",
+      "2) 朗報",
+      "3) 情報",
+      "4) 速報"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "この本は内容が難しすぎて、初心者には　_______　が高いと思う。",
+    "options": [
+      "1) リミット",
+      "2) ブロック",
+      "3) ノルマ",
+      "4) ハードル"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "この業者は魚を缶詰に　_______　し、それを海外に輸出している。",
+    "options": [
+      "1) 変換",
+      "2) 転換",
+      "3) 細工",
+      "4) 加工"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "トラブルが発生した場合には　_______　対応が必要だ。",
+    "options": [
+      "1) すばやい",
+      "2) かしこい",
+      "3) ねぶかい",
+      "4) せつない"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "あの人は｢申請書は締め切りまでに絶対に提出した｣と、まだ　_______　いる。",
+    "options": [
+      "1) 言い残して",
+      "2) 言い張って",
+      "3) 言い渡して",
+      "4) 言い放って"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "いろいろ困難にぶつかったが、　_______　一行は無事に山頂にたどり着いた。",
+    "options": [
+      "1) どうやら",
+      "2) なにやら",
+      "3) なにしろ",
+      "4) なるたけ"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "_______　ある大人なら、そんな子供っぽいことはしないはずだ。",
+    "options": [
+      "1) 見識",
+      "2) 良心",
+      "3) 良識",
+      "4) 博識"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "帰り道で　_______　強盗に襲われ、アクセサリーや所持金は全部奪われた。",
+    "options": [
+      "1) 素顔",
+      "2) 似顔",
+      "3) 工面",
+      "4) 覆面"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "この国に来たころは、言葉も通じず知人もいなくて、とても　_______　気持ちになったものだ。",
+    "options": [
+      "1) かすかな",
+      "2) 心細い",
+      "3) ひそかな",
+      "4) 心無い"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "山田氏は当時のことを「回想して」次のように語った。",
+    "options": [
+      "1) 反省して",
+      "2) 考え直して",
+      "3) 後悔して",
+      "4) 思い返して"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "課長は言動が「あらっぽい」ので、女子社員に人気がない。",
+    "options": [
+      "1) ずるい",
+      "2) 乱暴な",
+      "3) まぎらわしい",
+      "4) 大げさな"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "東名高速はあちこちで「渋滞して」いるそうである。",
+    "options": [
+      "1) とがめて",
+      "2) ねばって",
+      "3) とどこおって",
+      "4) にじんで"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "努力をすれば「おのずと」結果に表れてくる。",
+    "options": [
+      "1) だんだん",
+      "2) はっきり",
+      "3) 自然に",
+      "4) 絶対に"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "好きな人に対してわざと「そっけない」態度を取ることもある。",
+    "options": [
+      "1) 冷淡な",
+      "2) 誠実な",
+      "3) 明確な",
+      "4) 謙虚な"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "病後の　_______　に、毎日１時間ぐらい体を動かしている。",
+    "options": [
+      "1) リクエスト",
+      "2) リストラ",
+      "3) リハビリ",
+      "4) リフレッシュ"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "資金繰りに　_______　、やむを得ず破産申告をした。",
+    "options": [
+      "1) 行き届き",
+      "2) 行き詰まり",
+      "3) 行き違い",
+      "4) 追い詰まり"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "この数年で数々の食品問題が発覚し、食の安全に対する信頼が　_______　はじめた。",
+    "options": [
+      "1) 震え",
+      "2) 浮かれ",
+      "3) 揺らぎ",
+      "4) 乱れ"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "妊娠を口にした社員を辞めさせるとは時代　_______　もはなはだしい。",
+    "options": [
+      "1) 誤解",
+      "2) 誤差",
+      "3) 錯覚",
+      "4) 錯誤"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "_______　とした森の奥の細道を３時間近く歩き続けてきた。",
+    "options": [
+      "1) さっそう",
+      "2) うっそう",
+      "3) しっそう",
+      "4) いっそう"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "発散",
+    "options": [
+      "1) インターネット時代になり、情報を発散することが容易になった。",
+      "2) 袋を落として、コーヒーの粉を辺り一面に発散してしまった。",
+      "3) 夏の暑い時には、朝晩2回ぐらい庭に水を発散している。",
+      "4) 冷蔵庫は、外部に熱を発散することで、内部を冷やしている。"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "大概",
+    "options": [
+      "1) 宿題は大概本の１ページから５ページまで予習しなさい。",
+      "2) 子供がゲームに熱中することは悪いとは大概言えない。",
+      "3) 休みの日に彼は大概家にいるから、行ってみよう。",
+      "4) 先端技術の情報が大概に地国に流されてしまった。"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "ブランク",
+    "options": [
+      "1) ２年のブランクがあり心配だったが、先月から職場に復帰した。",
+      "2) １５分ほどブランクにしませんか。みんな疲れたようだし。",
+      "3) プレゼンの最中は緊張しちゃって、頭がブランクだったよ。",
+      "4) 大事なデータをブランクしてしまった。"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "貫く",
+    "options": [
+      "1) 危険な戦場に貫いてニュースを伝えようとする。",
+      "2) 日ごろの努力が今日の成功に貫いてくれた。",
+      "3) 外国暮らしも６年目になるが、なかなか貫けないものだ。",
+      "4) 自分の主張を最後まで貫いて譲らない。"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "無造作",
+    "options": [
+      "1) 専門店でしか買えなかった商品が、最近はどこでも無造作に買える。",
+      "2) あの人は料理の味に無造作で、食べられれば何でもいいらしい。",
+      "3) 彼女はおしゃれにはあまり興味がないようで、髪も無造作に束ねているだけだ。",
+      "4) 高級レストランにしては雰囲気が無造作で、初めての人でも入りやすい。"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "商品の原価が上がったが、販売価格への影響は「当面」ないだろう。",
+    "options": [
+      "1) しばらくは",
+      "2) 直接は",
+      "3) まさか",
+      "4) 大して"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "定期的に試験を行うのが必要だ。「ともすれば」、学生は怠けがちになる。",
+    "options": [
+      "1) どうかすると",
+      "2) かならずしも",
+      "3) なにからなにまで",
+      "4) 手当たり次第に"
+    ],
+    "correct_answer": "1",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "入社式なんだから、服は専門店に「あつらえて」もらったら？",
+    "options": [
+      "1) 発信して",
+      "2) 受信して",
+      "3) 注文して",
+      "4) 受注して"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "それは「人情味」あふれる行いだ。",
+    "options": [
+      "1) なじみ",
+      "2) なれ",
+      "3) なぐさめ",
+      "4) なさけ"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "これは「手分け」したほうがいい。",
+    "options": [
+      "1) 分配",
+      "2) 分担",
+      "3) 分解",
+      "4) 分別"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "またがる",
+    "options": [
+      "1) 例の案をめぐって一週間にまたがって弁論が繰り広げられた。",
+      "2) 数匹のウサギは、ぴょんぴょんとそのみぞをまたがった。",
+      "3) 少年でありながら、一人でヨットに乗って太平洋をまたがった。",
+      "4) そのイベントはA市とB市にまたがる国立森林公園で開催されている。"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "ねたむ",
+    "options": [
+      "1) 諸君が全力を尽くすことをねたんでいる。",
+      "2) あなたはさすがにわたしがねたんだだけのことはある。",
+      "3) 業績がいいので、同僚からねたまれている。",
+      "4) 人の弱みにつけこんで金品をねたんだ。"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "免除",
+    "options": [
+      "1) 会費を２年間滞納すると、自動的に会から免除されます。",
+      "2) ３年後にもう一度試験を受けないと、この資格は免除されます。",
+      "3) 入学試験の成績優秀者は、入学金が免除になります。",
+      "4) うがいをすれば、風邪の免除になります。"
+    ],
+    "correct_answer": "3",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "デザート",
+    "options": [
+      "1) ティファニーの結婚指輪は洗練されたデザートで人気を博している。",
+      "2) デザートとは、食事のあとに出される果物や菓子のことをいう。",
+      "3) 万が一の事態に備えて大切なデザートのバックアップを習慣づける。",
+      "4) 各デザートでバレンタイン商戦がピークを迎えている。"
+    ],
+    "correct_answer": "2",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  },
+  {
+    "section": "vocab",
+    "subsection": "sentence_completion",
+    "question_text": "ごたごた",
+    "options": [
+      "1) ごたごたになって帰ってきた。",
+      "2) 何かごたごたしたものを踏んだ。",
+      "3) 子供たちが恐怖で歯がごたごた鳴った。",
+      "4) 引っ越しのごたごたで本を数冊なくしてしまった。"
+    ],
+    "correct_answer": "4",
+    "explanation": null,
+    "tags": [],
+    "difficulty": 3
+  }
+]

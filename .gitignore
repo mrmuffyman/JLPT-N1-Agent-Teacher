@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# sqlite database
+jlpt-n1.db
+jlpt-n1.db-wal
+jlpt-n1.db-shm
+jlpt-n1.db-journal
+
+# scraping artifacts
+scripts/.venv/
+src/data/html/
